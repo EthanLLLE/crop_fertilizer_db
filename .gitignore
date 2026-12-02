@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.venv-*/
+.DS_Store
+.env*
+!.env.example
+env
+env.*
+envexample
+sources/*.pdf
+# 本專案刻意提交 output/，讓 GitHub 可直接提供 CSV/JSON/SQLite 成品。

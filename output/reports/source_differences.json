@@ -1,0 +1,56 @@
+[
+  {
+    "web_id": 3,
+    "crop_name": "甘藷",
+    "severity": "medium",
+    "reason": "官方網頁為舊式施肥資料，缺少栽培與土壤段落。",
+    "resolution": "已套用純文字版補齊並以PDF頁面核對；原始網頁HTML仍保留。",
+    "printed_page": 31,
+    "pdf_page": 43
+  },
+  {
+    "web_id": 34,
+    "crop_name": "甜柿",
+    "severity": "medium",
+    "reason": "官方網頁為舊式施肥資料，缺少栽培與土壤段落。",
+    "resolution": "已套用純文字版補齊並以PDF頁面核對；原始網頁HTML仍保留。",
+    "printed_page": 75,
+    "pdf_page": 87
+  },
+  {
+    "web_id": 132,
+    "crop_name": "洋蔥",
+    "severity": "high",
+    "reason": "網頁內容缺段且氧化鉀與堆肥數值未更新為第七版。",
+    "resolution": "已套用純文字版補齊並以PDF頁面核對；原始網頁HTML仍保留。",
+    "printed_page": 105,
+    "pdf_page": 117
+  },
+  {
+    "web_id": 137,
+    "crop_name": "毛豆",
+    "severity": "high",
+    "reason": "網頁內容為舊版季作施肥值，與第七版PDF不一致。",
+    "resolution": "已套用純文字版補齊並以PDF頁面核對；原始網頁HTML仍保留。",
+    "printed_page": 115,
+    "pdf_page": 127
+  },
+  {
+    "web_id": 138,
+    "crop_name": "豆薯",
+    "severity": "high",
+    "reason": "網頁內容缺段且施肥數值與第七版PDF不一致。",
+    "resolution": "已套用純文字版補齊並以PDF頁面核對；原始網頁HTML仍保留。",
+    "printed_page": 87,
+    "pdf_page": 99
+  },
+  {
+    "web_id": 156,
+    "crop_name": "甜高粱",
+    "severity": "low",
+    "reason": "官方網頁將「基肥氮量」誤植為「基肥氮氣量」。",
+    "resolution": "已套用純文字版補齊並以PDF頁面核對；原始網頁HTML仍保留。",
+    "printed_page": 142,
+    "pdf_page": 154
+  }
+]

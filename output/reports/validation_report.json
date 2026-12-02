@@ -1,0 +1,60 @@
+{
+  "status": "passed",
+  "fetched_at": "2026-08-25T02:43:27.918052+00:00",
+  "source_mode": "snapshot:output/raw/taifer_indexpost_general_crops.json",
+  "site_general_crop_count": 139,
+  "selected_handbook_entry_count": 127,
+  "excluded_site_entry_count": 12,
+  "category_count": 12,
+  "category_counts": {
+    "穀類作物": 8,
+    "薯類作物": 3,
+    "豆類及油類作物": 6,
+    "特用作物": 14,
+    "果樹": 24,
+    "蔬菜（根莖菜類）": 15,
+    "蔬菜（葉菜類）": 15,
+    "蔬菜（花菜類）": 3,
+    "蔬菜（豆菜類）": 5,
+    "蔬菜（瓜果類）": 13,
+    "花卉": 12,
+    "綠肥及牧草": 9
+  },
+  "table_count": 158,
+  "preferred_table_count": 159,
+  "pdf_verified_entry_count": 6,
+  "source_entries_without_all_three_sections": [
+    {
+      "web_id": 3,
+      "crop_name": "甘藷",
+      "reason": "official web record uses a legacy fertilizer-only format"
+    },
+    {
+      "web_id": 34,
+      "crop_name": "甜柿",
+      "reason": "official web record uses a legacy fertilizer-only format"
+    },
+    {
+      "web_id": 138,
+      "crop_name": "豆薯",
+      "reason": "official web record uses a legacy fertilizer-only format"
+    },
+    {
+      "web_id": 132,
+      "crop_name": "洋蔥",
+      "reason": "official web record uses a legacy fertilizer-only format"
+    },
+    {
+      "web_id": 137,
+      "crop_name": "毛豆",
+      "reason": "official web record uses a legacy fertilizer-only format"
+    }
+  ],
+  "preferred_entries_without_all_three_sections": [],
+  "data_quality_issue_count": 6,
+  "notes": [
+    "All raw web HTML and source tables are preserved unchanged.",
+    "Six targeted records carry a PDF-verified overlay; the other 121 remain web_extracted.",
+    "PDF-verified preferred tables replace conflicting web tables for IDs 138, 132 and 137."
+  ]
+}

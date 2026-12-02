@@ -1,0 +1,11 @@
+-- 這是說明模板，不要直接把真實密碼寫進SQL或提交GitHub。
+-- 請改用：python src/configure_maiagent_reader.py
+
+-- 建立結果等同於：
+-- CREATE ROLE maiagent_reader LOGIN PASSWORD '<由環境變數提供>';
+-- GRANT CONNECT ON DATABASE postgres TO maiagent_reader;
+-- GRANT USAGE ON SCHEMA fertilizer TO maiagent_reader;
+-- GRANT SELECT ON fertilizer.v_agent_categories TO maiagent_reader;
+-- GRANT SELECT ON fertilizer.v_agent_crop_knowledge TO maiagent_reader;
+-- GRANT SELECT ON fertilizer.v_agent_fertilizer_tables TO maiagent_reader;
+-- GRANT SELECT ON fertilizer.v_agent_data_quality TO maiagent_reader;

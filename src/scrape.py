@@ -25,6 +25,7 @@ from typing import Any, Iterable
 
 from lxml import etree
 from lxml import html as lxml_html
+from structure_recommendations import build_rice_recommendations
 
 
 BASE_URL = "https://m.moa.gov.tw"
@@ -271,6 +272,7 @@ def build_database(
     entries: list[dict[str, Any]],
     source_tables: list[dict[str, Any]],
     preferred_tables: list[dict[str, Any]],
+    recommendations: list[dict[str, Any]],
     issues: list[dict[str, Any]],
     fetched_at: str,
 ) -> None:
@@ -347,6 +349,34 @@ def build_database(
             printed_page INTEGER,
             pdf_page INTEGER
         );
+        CREATE TABLE fertilizer_recommendations (
+            recommendation_id TEXT PRIMARY KEY,
+            entry_id INTEGER NOT NULL REFERENCES handbook_entries(entry_id),
+            source_table_id INTEGER NOT NULL REFERENCES preferred_tables(table_id),
+            source_row_index INTEGER NOT NULL,
+            source_column_index INTEGER NOT NULL,
+            recommendation_type TEXT NOT NULL,
+            nutrient TEXT NOT NULL,
+            stage TEXT NOT NULL,
+            value_min REAL,
+            value_max REAL,
+            value_raw TEXT NOT NULL,
+            value_component_raw TEXT NOT NULL,
+            unit TEXT,
+            conditions_json TEXT NOT NULL,
+            notes TEXT NOT NULL,
+            source TEXT NOT NULL,
+            verification_status TEXT NOT NULL,
+            value_status TEXT NOT NULL
+        );
+        CREATE INDEX idx_recommendations_crop_nutrient
+            ON fertilizer_recommendations(entry_id, nutrient, recommendation_type);
+        CREATE VIEW v_fertilizer_recommendations AS
+        SELECT r.*, e.web_id, e.crop_name, t.ordinal AS source_table_ordinal,
+               t.caption AS source_table_caption
+        FROM fertilizer_recommendations r
+        JOIN handbook_entries e ON e.entry_id = r.entry_id
+        JOIN preferred_tables t ON t.table_id = r.source_table_id;
         CREATE VIRTUAL TABLE entry_search USING fts5(
             crop_name,
             cultivation_notes,
@@ -456,6 +486,27 @@ def build_database(
                 table["source"],
             ),
         )
+    preferred_table_ids = {
+        (table["web_id"], table["ordinal"]): table_id
+        for table_id, table in enumerate(preferred_tables, start=1)
+    }
+    for recommendation in recommendations:
+        connection.execute(
+            """INSERT INTO fertilizer_recommendations
+            (recommendation_id,entry_id,source_table_id,source_row_index,source_column_index,
+             recommendation_type,nutrient,stage,value_min,value_max,value_raw,value_component_raw,unit,
+             conditions_json,notes,source,verification_status,value_status)
+            VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
+            (recommendation["recommendation_id"], entry_id_by_web_id[recommendation["web_id"]],
+             preferred_table_ids[(recommendation["web_id"], recommendation["source_table_ordinal"])],
+             recommendation["source_row_index"], recommendation["source_column_index"],
+             recommendation["recommendation_type"], recommendation["nutrient"],
+             recommendation["stage"], recommendation["value_min"], recommendation["value_max"],
+             recommendation["value_raw"], recommendation["value_component_raw"], recommendation["unit"],
+             json.dumps(recommendation["conditions"], ensure_ascii=False), recommendation["notes"],
+             recommendation["source"], recommendation["verification_status"],
+             recommendation["value_status"]),
+        )
     for issue_id, issue in enumerate(issues, start=1):
         connection.execute(
             """INSERT INTO data_quality_issues
@@ -556,6 +607,7 @@ def main() -> int:
                     dict(table, web_id=web_id, crop_name=crop_name, source="pdf_verified_overlay")
                 )
     preferred_tables.sort(key=lambda table: (table["web_id"], table["ordinal"]))
+    recommendations = build_rice_recommendations(preferred_tables)
     issues = [
         {
             "web_id": web_id,
@@ -585,6 +637,9 @@ def main() -> int:
     )
     (output / "data" / "preferred_tables.json").write_text(
         json.dumps(preferred_tables, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    (output / "data" / "fertilizer_recommendations.json").write_text(
+        json.dumps(recommendations, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     (output / "reports" / "source_differences.json").write_text(
         json.dumps(issues, ensure_ascii=False, indent=2), encoding="utf-8"
@@ -646,6 +701,18 @@ def main() -> int:
         output / "data" / "preferred_tables.csv", preferred_table_rows,
         ["web_id", "crop_name", "ordinal", "caption", "grid_json", "source"],
     )
+    recommendation_rows = [
+        {**row, "conditions_json": json.dumps(row["conditions"], ensure_ascii=False)}
+        for row in recommendations
+    ]
+    write_csv(
+        output / "data" / "fertilizer_recommendations.csv", recommendation_rows,
+        ["recommendation_id", "web_id", "crop_name", "source_table_ordinal",
+         "source_table_caption", "source_row_index", "source_column_index",
+         "recommendation_type", "nutrient", "stage", "value_min", "value_max",
+         "value_raw", "value_component_raw", "unit", "conditions_json", "notes", "source",
+         "verification_status", "value_status"],
+    )
     write_csv(
         output / "reports" / "source_differences.csv", issues,
         ["web_id", "crop_name", "severity", "reason", "resolution", "printed_page", "pdf_page"],
@@ -656,6 +723,7 @@ def main() -> int:
         processed_entries,
         all_tables,
         preferred_tables,
+        recommendations,
         issues,
         fetched_at,
     )
@@ -678,6 +746,8 @@ def main() -> int:
         "category_counts": category_counts,
         "table_count": len(all_tables),
         "preferred_table_count": len(preferred_tables),
+        "structured_recommendation_count": len(recommendations),
+        "structured_recommendation_pilot": "水稻（web_id=1），第1至7表",
         "pdf_verified_entry_count": len(corrections),
         "source_entries_without_all_three_sections": [
             {

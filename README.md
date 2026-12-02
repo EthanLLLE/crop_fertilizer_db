@@ -56,7 +56,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 .\scripts\prepare_maiagent_connection.ps1
 ```
 
-它會建立只能查詢4個AI檢視表的 `maiagent_reader` 帳號，並在畫面顯示可貼入MaiAgent後台的connection string。
+它會建立只能查詢5個AI檢視表的 `maiagent_reader` 帳號，並在畫面顯示可貼入MaiAgent後台的connection string。
 
 ## 輸出
 
@@ -67,6 +67,8 @@ output/
 ├── data/entries.json
 ├── data/preferred_tables.csv
 ├── data/preferred_tables.json
+├── data/fertilizer_recommendations.csv
+├── data/fertilizer_recommendations.json
 ├── data/excluded_site_entries.csv
 ├── data/tables.csv
 ├── data/tables.json
@@ -89,6 +91,10 @@ scripts/deploy_supabase.ps1
 scripts/prepare_maiagent_connection.ps1
 ```
 
+結構化施肥推薦目前先提供水稻試點（官方網頁表1至表7，共164筆欄位化紀錄），原始格線仍保留。
+數值會帶來源表格、列欄位置及核對狀態；`pending_source_review` 代表尚未逐筆PDF核對，不能當作已核定推薦。
+可查SQLite的 `v_fertilizer_recommendations`，或Supabase的 `fertilizer.v_agent_fertilizer_recommendations`。
+
 ## SQLite查詢範例
 
 ```sql
@@ -110,12 +116,19 @@ JOIN handbook_entries e ON e.entry_id = p.entry_id
 WHERE e.web_id IN (132, 137, 138);
 ```
 
+```sql
+SELECT crop_name, nutrient, stage, value_min, value_max, unit, conditions
+FROM v_fertilizer_recommendations
+WHERE web_id = 1 AND nutrient = 'P2O5'
+  AND conditions->>'season' = '一期作';
+```
+
 ## 重要限制
 
 1. 網頁資料可能有轉錄錯誤。本版已針對6筆已知問題建立可追溯校正層，詳見 `docs/data_quality_report.md`。
 2. 官方列表共有139筆一般作物；本專案依第七版目錄選出127筆，另將12筆排除紀錄列於 `excluded_site_entries.csv`。
 3. 甘藷、甜柿、豆薯、洋蔥、毛豆的官方網頁原始內容仍採舊式格式；preferred layer 已補齊，原文則保留供核對。
-4. 本版保存表格格線，但尚未將所有表格轉為統一的N、P2O5、K2O數值模型。
+4. 結構化推薦目前僅涵蓋水稻表1至表7，且仍待逐筆PDF核對；其他作物尚未正規化。
 5. 公開發布前應確認資料授權；程式碼授權與資料內容授權應分開處理。
 6. 不應把原始PDF直接提交到GitHub。
 7. Supabase免費專案可能在一週無活動後暫停且不含自動備份；GitHub中的資料與匯入程式應作為可重建來源。

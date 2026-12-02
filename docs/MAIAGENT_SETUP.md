@@ -35,12 +35,13 @@
 postgresql://maiagent_reader.PROJECT_REF:唯讀密碼@POOLER_HOST:5432/postgres?sslmode=require
 ```
 
-## 2. 只勾選／開放這4個檢視表
+## 2. 只勾選／開放這5個檢視表
 
 - `v_agent_categories`：12類作物及數量。
 - `v_agent_crop_knowledge`：作物、栽培、土壤、施肥與來源狀態。
 - `v_agent_fertilizer_tables`：施肥表格；`grid`為JSON，`table_text`為可搜尋文字。
 - `v_agent_data_quality`：網頁與PDF差異及處理方式。
+- `v_agent_fertilizer_recommendations`：水稻結構化推薦試點，含數值、條件、施肥時期、來源表格與核對狀態。`pending_source_review` 尚未人工核對來源，不可作為已確認推薦。
 
 `maiagent_reader`沒有INSERT、UPDATE、DELETE、CREATE或底層原始表權限；即使Text-to-SQL產生錯誤的寫入語句，也無法改動資料。
 
@@ -51,6 +52,7 @@ postgresql://maiagent_reader.PROJECT_REF:唯讀密碼@POOLER_HOST:5432/postgres?
 主要使用 fertilizer.v_agent_crop_knowledge 查詢栽培要點、土壤適應性和施肥要點；
 使用 fertilizer.v_agent_fertilizer_tables 查詢施肥推薦表；
 使用 fertilizer.v_agent_data_quality 判斷來源差異。
+使用 fertilizer.v_agent_fertilizer_recommendations 查詢水稻結構化試點；必須檢查 verification_status，pending_source_review 代表尚未逐筆核對來源，不可宣稱為核定建議。
 中文搜尋使用 ILIKE，例如 crop_name ILIKE '%毛豆%'。
 回答施肥量時必須同時回報單位、施肥時期、作物名稱及資料來源。
 review_status='pdf_verified' 代表已對照PDF；web_extracted僅代表官方網頁擷取完成。
@@ -79,4 +81,4 @@ review_status='pdf_verified' 代表已對照PDF；web_extracted僅代表官方�
 
 ## 5. 目前資料限制
 
-施肥表沿用手冊原始格線，尚未把127種作物全部轉成一致的「肥料元素、最低量、最高量、時期、分配率」正規化欄位。因此Text-to-SQL可以準確找到作物及表格，但不適合直接做全作物數值排名或統計比較。若下一階段要進行N、P2O5、K2O跨作物分析，應再建立正規化的 `fertilizer_recommendations` 表，而不是要求LLM臨時解析JSON。
+目前 `fertilizer_recommendations` 先結構化水稻表1至表7。條件存於 JSON 欄位，查詢時可依 season、variety、region/soil 與 soil_tests 等條件過濾；每筆仍附來源表格位置。所有試點資料目前標記 `pending_source_review`，須先人工核對PDF後才能當作已確認推薦。其他作物仍需分批整理，暫不適合全作物排名或統計。

@@ -16,6 +16,7 @@ VIEWS = (
     "v_agent_crop_knowledge",
     "v_agent_fertilizer_tables",
     "v_agent_data_quality",
+    "v_agent_fertilizer_recommendations",
 )
 
 

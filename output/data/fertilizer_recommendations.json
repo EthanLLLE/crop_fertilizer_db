@@ -1,0 +1,5586 @@
+[
+  {
+    "recommendation_id": "rice-t1-r1-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 1,
+    "source_table_caption": "表1、水稻秧苗期的三要素及本田氮(N)推薦量",
+    "source_row_index": 1,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "秧苗-育苗箱(克/箱)",
+    "value_min": 1.7,
+    "value_max": 1.7,
+    "value_raw": "1.7",
+    "value_component_raw": "1.7",
+    "unit": "克/箱",
+    "conditions": {
+      "season": "一期作"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t1-r2-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 1,
+    "source_table_caption": "表1、水稻秧苗期的三要素及本田氮(N)推薦量",
+    "source_row_index": 2,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "秧苗-育苗箱(克/箱)",
+    "value_min": 0.8,
+    "value_max": 0.8,
+    "value_raw": "0.8",
+    "value_component_raw": "0.8",
+    "unit": "克/箱",
+    "conditions": {
+      "season": "二期作"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t1-r3-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 1,
+    "source_table_caption": "表1、水稻秧苗期的三要素及本田氮(N)推薦量",
+    "source_row_index": 3,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "秧苗-秧田(克/坪)",
+    "value_min": 30.0,
+    "value_max": 40.0,
+    "value_raw": "30-40",
+    "value_component_raw": "30-40",
+    "unit": "克/坪",
+    "conditions": {
+      "season": "一期作"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t1-r4-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 1,
+    "source_table_caption": "表1、水稻秧苗期的三要素及本田氮(N)推薦量",
+    "source_row_index": 4,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "秧苗-秧田(克/坪)",
+    "value_min": 15.0,
+    "value_max": 20.0,
+    "value_raw": "15-20",
+    "value_component_raw": "15-20",
+    "unit": "克/坪",
+    "conditions": {
+      "season": "二期作"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t1-r5-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 1,
+    "source_table_caption": "表1、水稻秧苗期的三要素及本田氮(N)推薦量",
+    "source_row_index": 5,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "本田全期推薦量",
+    "value_min": 110.0,
+    "value_max": 140.0,
+    "value_raw": "110-140",
+    "value_component_raw": "110-140",
+    "unit": null,
+    "conditions": {
+      "season": "一期作",
+      "variety": "粳稻",
+      "region_group": "中、南、東部"
+    },
+    "notes": "本田推薦量單位原表未在此表格列明",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t1-r6-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 1,
+    "source_table_caption": "表1、水稻秧苗期的三要素及本田氮(N)推薦量",
+    "source_row_index": 6,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "本田全期推薦量",
+    "value_min": 90.0,
+    "value_max": 120.0,
+    "value_raw": "90-120",
+    "value_component_raw": "90-120",
+    "unit": null,
+    "conditions": {
+      "season": "二期作",
+      "variety": "粳稻",
+      "region_group": "中、南、東部"
+    },
+    "notes": "本田推薦量單位原表未在此表格列明",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t1-r7-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 1,
+    "source_table_caption": "表1、水稻秧苗期的三要素及本田氮(N)推薦量",
+    "source_row_index": 7,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "本田全期推薦量",
+    "value_min": 100.0,
+    "value_max": 120.0,
+    "value_raw": "100-120",
+    "value_component_raw": "100-120",
+    "unit": null,
+    "conditions": {
+      "season": "一期作",
+      "variety": "粳稻",
+      "region_group": "北部"
+    },
+    "notes": "本田推薦量單位原表未在此表格列明",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t1-r8-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 1,
+    "source_table_caption": "表1、水稻秧苗期的三要素及本田氮(N)推薦量",
+    "source_row_index": 8,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "本田全期推薦量",
+    "value_min": 90.0,
+    "value_max": 110.0,
+    "value_raw": "90-110",
+    "value_component_raw": "90-110",
+    "unit": null,
+    "conditions": {
+      "season": "二期作",
+      "variety": "粳稻",
+      "region_group": "北部"
+    },
+    "notes": "本田推薦量單位原表未在此表格列明",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t1-r9-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 1,
+    "source_table_caption": "表1、水稻秧苗期的三要素及本田氮(N)推薦量",
+    "source_row_index": 9,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "本田全期推薦量",
+    "value_min": 130.0,
+    "value_max": 150.0,
+    "value_raw": "130-150",
+    "value_component_raw": "130-150",
+    "unit": null,
+    "conditions": {
+      "season": "一期作",
+      "variety": "秈稻",
+      "region_group": "中、南、東部"
+    },
+    "notes": "本田推薦量單位原表未在此表格列明",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t1-r10-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 1,
+    "source_table_caption": "表1、水稻秧苗期的三要素及本田氮(N)推薦量",
+    "source_row_index": 10,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "本田全期推薦量",
+    "value_min": 100.0,
+    "value_max": 120.0,
+    "value_raw": "100-120",
+    "value_component_raw": "100-120",
+    "unit": null,
+    "conditions": {
+      "season": "二期作",
+      "variety": "秈稻",
+      "region_group": "中、南、東部"
+    },
+    "notes": "本田推薦量單位原表未在此表格列明",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t1-r11-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 1,
+    "source_table_caption": "表1、水稻秧苗期的三要素及本田氮(N)推薦量",
+    "source_row_index": 11,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "本田全期推薦量",
+    "value_min": 120.0,
+    "value_max": 130.0,
+    "value_raw": "120-130",
+    "value_component_raw": "120-130",
+    "unit": null,
+    "conditions": {
+      "season": "一期作",
+      "variety": "秈稻",
+      "region_group": "北部"
+    },
+    "notes": "本田推薦量單位原表未在此表格列明",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t1-r12-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 1,
+    "source_table_caption": "表1、水稻秧苗期的三要素及本田氮(N)推薦量",
+    "source_row_index": 12,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "本田全期推薦量",
+    "value_min": 90.0,
+    "value_max": 120.0,
+    "value_raw": "90-120",
+    "value_component_raw": "90-120",
+    "unit": null,
+    "conditions": {
+      "season": "二期作",
+      "variety": "秈稻",
+      "region_group": "北部"
+    },
+    "notes": "本田推薦量單位原表未在此表格列明",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t2-r2-c2-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 2,
+    "source_table_caption": "表2、根據土壤分析結果推薦磷酐(P2O5)量",
+    "source_row_index": 2,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 70.0,
+    "value_max": 80.0,
+    "value_raw": "70-80",
+    "value_component_raw": "70-80",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "一期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性磷",
+          "method": "白雷氏第1法",
+          "unit": "mg/kg",
+          "range_raw": "<1.6",
+          "range": {
+            "min": null,
+            "max": 1.6,
+            "min_inclusive": null,
+            "max_inclusive": false
+          }
+        }
+      ],
+      "soil_grade": "極低"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t2-r2-c3-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 2,
+    "source_table_caption": "表2、根據土壤分析結果推薦磷酐(P2O5)量",
+    "source_row_index": 2,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 50.0,
+    "value_max": 60.0,
+    "value_raw": "50-60",
+    "value_component_raw": "50-60",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "二期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性磷",
+          "method": "白雷氏第1法",
+          "unit": "mg/kg",
+          "range_raw": "<1.6",
+          "range": {
+            "min": null,
+            "max": 1.6,
+            "min_inclusive": null,
+            "max_inclusive": false
+          }
+        }
+      ],
+      "soil_grade": "極低"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t2-r3-c2-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 2,
+    "source_table_caption": "表2、根據土壤分析結果推薦磷酐(P2O5)量",
+    "source_row_index": 3,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 60.0,
+    "value_max": 70.0,
+    "value_raw": "60-70",
+    "value_component_raw": "60-70",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "一期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性磷",
+          "method": "白雷氏第1法",
+          "unit": "mg/kg",
+          "range_raw": "1.7-5.0",
+          "range": {
+            "min": 1.7,
+            "max": 5.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ],
+      "soil_grade": "低"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t2-r3-c3-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 2,
+    "source_table_caption": "表2、根據土壤分析結果推薦磷酐(P2O5)量",
+    "source_row_index": 3,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 40.0,
+    "value_max": 50.0,
+    "value_raw": "40-50",
+    "value_component_raw": "40-50",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "二期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性磷",
+          "method": "白雷氏第1法",
+          "unit": "mg/kg",
+          "range_raw": "1.7-5.0",
+          "range": {
+            "min": 1.7,
+            "max": 5.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ],
+      "soil_grade": "低"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t2-r4-c2-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 2,
+    "source_table_caption": "表2、根據土壤分析結果推薦磷酐(P2O5)量",
+    "source_row_index": 4,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 40.0,
+    "value_max": 60.0,
+    "value_raw": "40-60",
+    "value_component_raw": "40-60",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "一期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性磷",
+          "method": "白雷氏第1法",
+          "unit": "mg/kg",
+          "range_raw": "5.1-12.0",
+          "range": {
+            "min": 5.1,
+            "max": 12.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ],
+      "soil_grade": "中"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t2-r4-c3-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 2,
+    "source_table_caption": "表2、根據土壤分析結果推薦磷酐(P2O5)量",
+    "source_row_index": 4,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 30.0,
+    "value_max": 40.0,
+    "value_raw": "30-40",
+    "value_component_raw": "30-40",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "二期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性磷",
+          "method": "白雷氏第1法",
+          "unit": "mg/kg",
+          "range_raw": "5.1-12.0",
+          "range": {
+            "min": 5.1,
+            "max": 12.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ],
+      "soil_grade": "中"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t2-r5-c2-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 2,
+    "source_table_caption": "表2、根據土壤分析結果推薦磷酐(P2O5)量",
+    "source_row_index": 5,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 20.0,
+    "value_max": 40.0,
+    "value_raw": "20-40",
+    "value_component_raw": "20-40",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "一期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性磷",
+          "method": "白雷氏第1法",
+          "unit": "mg/kg",
+          "range_raw": "12.1-30",
+          "range": {
+            "min": 12.1,
+            "max": 30.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ],
+      "soil_grade": "高"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t2-r5-c3-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 2,
+    "source_table_caption": "表2、根據土壤分析結果推薦磷酐(P2O5)量",
+    "source_row_index": 5,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 20.0,
+    "value_max": 30.0,
+    "value_raw": "20-30",
+    "value_component_raw": "20-30",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "二期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性磷",
+          "method": "白雷氏第1法",
+          "unit": "mg/kg",
+          "range_raw": "12.1-30",
+          "range": {
+            "min": 12.1,
+            "max": 30.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ],
+      "soil_grade": "高"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t2-r6-c2-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 2,
+    "source_table_caption": "表2、根據土壤分析結果推薦磷酐(P2O5)量",
+    "source_row_index": 6,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 0.0,
+    "value_max": 30.0,
+    "value_raw": "0-30",
+    "value_component_raw": "0-30",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "一期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性磷",
+          "method": "白雷氏第1法",
+          "unit": "mg/kg",
+          "range_raw": ">30",
+          "range": {
+            "min": 30.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        }
+      ],
+      "soil_grade": "極高"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t2-r6-c3-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 2,
+    "source_table_caption": "表2、根據土壤分析結果推薦磷酐(P2O5)量",
+    "source_row_index": 6,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 0.0,
+    "value_max": 20.0,
+    "value_raw": "0-20",
+    "value_component_raw": "0-20",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "二期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性磷",
+          "method": "白雷氏第1法",
+          "unit": "mg/kg",
+          "range_raw": ">30",
+          "range": {
+            "min": 30.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        }
+      ],
+      "soil_grade": "極高"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t3-r2-c2-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 3,
+    "source_table_caption": "表3、根據土壤分析結果推薦氧化鉀(K2O)量",
+    "source_row_index": 2,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 60.0,
+    "value_max": 70.0,
+    "value_raw": "60-70",
+    "value_component_raw": "60-70",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "一期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性鉀",
+          "method": "孟立克第3法",
+          "unit": "mg/kg",
+          "range_raw": "<15",
+          "range": {
+            "min": null,
+            "max": 15.0,
+            "min_inclusive": null,
+            "max_inclusive": false
+          }
+        }
+      ],
+      "soil_grade": "極低"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t3-r2-c3-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 3,
+    "source_table_caption": "表3、根據土壤分析結果推薦氧化鉀(K2O)量",
+    "source_row_index": 2,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 80.0,
+    "value_max": 90.0,
+    "value_raw": "80-90",
+    "value_component_raw": "80-90",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "二期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性鉀",
+          "method": "孟立克第3法",
+          "unit": "mg/kg",
+          "range_raw": "<15",
+          "range": {
+            "min": null,
+            "max": 15.0,
+            "min_inclusive": null,
+            "max_inclusive": false
+          }
+        }
+      ],
+      "soil_grade": "極低"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t3-r3-c2-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 3,
+    "source_table_caption": "表3、根據土壤分析結果推薦氧化鉀(K2O)量",
+    "source_row_index": 3,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 50.0,
+    "value_max": 60.0,
+    "value_raw": "50-60",
+    "value_component_raw": "50-60",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "一期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性鉀",
+          "method": "孟立克第3法",
+          "unit": "mg/kg",
+          "range_raw": "16-30",
+          "range": {
+            "min": 16.0,
+            "max": 30.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ],
+      "soil_grade": "低"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t3-r3-c3-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 3,
+    "source_table_caption": "表3、根據土壤分析結果推薦氧化鉀(K2O)量",
+    "source_row_index": 3,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 60.0,
+    "value_max": 80.0,
+    "value_raw": "60-80",
+    "value_component_raw": "60-80",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "二期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性鉀",
+          "method": "孟立克第3法",
+          "unit": "mg/kg",
+          "range_raw": "16-30",
+          "range": {
+            "min": 16.0,
+            "max": 30.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ],
+      "soil_grade": "低"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t3-r4-c2-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 3,
+    "source_table_caption": "表3、根據土壤分析結果推薦氧化鉀(K2O)量",
+    "source_row_index": 4,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 30.0,
+    "value_max": 50.0,
+    "value_raw": "30-50",
+    "value_component_raw": "30-50",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "一期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性鉀",
+          "method": "孟立克第3法",
+          "unit": "mg/kg",
+          "range_raw": "31-50",
+          "range": {
+            "min": 31.0,
+            "max": 50.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ],
+      "soil_grade": "中2"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t3-r4-c3-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 3,
+    "source_table_caption": "表3、根據土壤分析結果推薦氧化鉀(K2O)量",
+    "source_row_index": 4,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 40.0,
+    "value_max": 60.0,
+    "value_raw": "40-60",
+    "value_component_raw": "40-60",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "二期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性鉀",
+          "method": "孟立克第3法",
+          "unit": "mg/kg",
+          "range_raw": "31-50",
+          "range": {
+            "min": 31.0,
+            "max": 50.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ],
+      "soil_grade": "中2"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t3-r5-c2-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 3,
+    "source_table_caption": "表3、根據土壤分析結果推薦氧化鉀(K2O)量",
+    "source_row_index": 5,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 0.0,
+    "value_max": 30.0,
+    "value_raw": "0-30",
+    "value_component_raw": "0-30",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "一期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性鉀",
+          "method": "孟立克第3法",
+          "unit": "mg/kg",
+          "range_raw": ">50",
+          "range": {
+            "min": 50.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        }
+      ],
+      "soil_grade": "高2"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t3-r5-c3-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 3,
+    "source_table_caption": "表3、根據土壤分析結果推薦氧化鉀(K2O)量",
+    "source_row_index": 5,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 0.0,
+    "value_max": 40.0,
+    "value_raw": "0-40",
+    "value_component_raw": "0-40",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "season": "二期作",
+      "soil_tests": [
+        {
+          "analyte": "有效性鉀",
+          "method": "孟立克第3法",
+          "unit": "mg/kg",
+          "range_raw": ">50",
+          "range": {
+            "min": 50.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        }
+      ],
+      "soil_grade": "高2"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r2-c2-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "基肥",
+    "value_min": 45.0,
+    "value_max": 45.0,
+    "value_raw": "45-50",
+    "value_component_raw": "45",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較細者 (黏土、黏質 坋質壤土)",
+      "season": "一期作"
+    },
+    "notes": "原表以一期作-二期作順序列出成對分配率",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r2-c2-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "基肥",
+    "value_min": 50.0,
+    "value_max": 50.0,
+    "value_raw": "45-50",
+    "value_component_raw": "50",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較細者 (黏土、黏質 坋質壤土)",
+      "season": "二期作"
+    },
+    "notes": "原表以一期作-二期作順序列出成對分配率",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r2-c3-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較細者 (黏土、黏質 坋質壤土)",
+      "season": "一期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r2-c3-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較細者 (黏土、黏質 坋質壤土)",
+      "season": "二期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r2-c4-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": 30.0,
+    "value_max": 30.0,
+    "value_raw": "30",
+    "value_component_raw": "30",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較細者 (黏土、黏質 坋質壤土)",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r2-c4-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": 30.0,
+    "value_max": 30.0,
+    "value_raw": "30",
+    "value_component_raw": "30",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較細者 (黏土、黏質 坋質壤土)",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r2-c5-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期45天／二期30天",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較細者 (黏土、黏質 坋質壤土)",
+      "season": "一期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r2-c5-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期45天／二期30天",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較細者 (黏土、黏質 坋質壤土)",
+      "season": "二期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r2-c6-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 6,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": 25.0,
+    "value_max": 25.0,
+    "value_raw": "25-20",
+    "value_component_raw": "25",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較細者 (黏土、黏質 坋質壤土)",
+      "season": "一期作"
+    },
+    "notes": "原表以一期作-二期作順序列出成對分配率",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r2-c6-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 6,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": 20.0,
+    "value_max": 20.0,
+    "value_raw": "25-20",
+    "value_component_raw": "20",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較細者 (黏土、黏質 坋質壤土)",
+      "season": "二期作"
+    },
+    "notes": "原表以一期作-二期作順序列出成對分配率",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r3-c2-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "基肥",
+    "value_min": 25.0,
+    "value_max": 25.0,
+    "value_raw": "25",
+    "value_component_raw": "25",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較粗者 (砂質壤土)",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r3-c2-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "基肥",
+    "value_min": 25.0,
+    "value_max": 25.0,
+    "value_raw": "25",
+    "value_component_raw": "25",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較粗者 (砂質壤土)",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r3-c3-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": 20.0,
+    "value_max": 20.0,
+    "value_raw": "20",
+    "value_component_raw": "20",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較粗者 (砂質壤土)",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r3-c3-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": 20.0,
+    "value_max": 20.0,
+    "value_raw": "20",
+    "value_component_raw": "20",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較粗者 (砂質壤土)",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r3-c4-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": 30.0,
+    "value_max": 30.0,
+    "value_raw": "30",
+    "value_component_raw": "30",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較粗者 (砂質壤土)",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r3-c4-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": 30.0,
+    "value_max": 30.0,
+    "value_raw": "30",
+    "value_component_raw": "30",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較粗者 (砂質壤土)",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r3-c5-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期45天／二期30天",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較粗者 (砂質壤土)",
+      "season": "一期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r3-c5-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期45天／二期30天",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較粗者 (砂質壤土)",
+      "season": "二期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r3-c6-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 6,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": 25.0,
+    "value_max": 25.0,
+    "value_raw": "25",
+    "value_component_raw": "25",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較粗者 (砂質壤土)",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r3-c6-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 6,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": 25.0,
+    "value_max": 25.0,
+    "value_raw": "25",
+    "value_component_raw": "25",
+    "unit": "%",
+    "conditions": {
+      "variety": "粳稻",
+      "region_or_soil": "質地較粗者 (砂質壤土)",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r4-c2-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "基肥",
+    "value_min": 30.0,
+    "value_max": 30.0,
+    "value_raw": "30",
+    "value_component_raw": "30",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "南部",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r4-c2-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "基肥",
+    "value_min": 30.0,
+    "value_max": 30.0,
+    "value_raw": "30",
+    "value_component_raw": "30",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "南部",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r4-c3-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "南部",
+      "season": "一期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r4-c3-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "南部",
+      "season": "二期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r4-c4-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": 30.0,
+    "value_max": 30.0,
+    "value_raw": "30",
+    "value_component_raw": "30",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "南部",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r4-c4-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": 30.0,
+    "value_max": 30.0,
+    "value_raw": "30",
+    "value_component_raw": "30",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "南部",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r4-c5-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期45天／二期30天",
+    "value_min": 40.0,
+    "value_max": 40.0,
+    "value_raw": "40",
+    "value_component_raw": "40",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "南部",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r4-c5-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期45天／二期30天",
+    "value_min": 40.0,
+    "value_max": 40.0,
+    "value_raw": "40",
+    "value_component_raw": "40",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "南部",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r4-c6-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 6,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "南部",
+      "season": "一期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r4-c6-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 6,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "南部",
+      "season": "二期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r5-c2-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "基肥",
+    "value_min": 25.0,
+    "value_max": 25.0,
+    "value_raw": "25",
+    "value_component_raw": "25",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "中北部",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r5-c2-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "基肥",
+    "value_min": 25.0,
+    "value_max": 25.0,
+    "value_raw": "25",
+    "value_component_raw": "25",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "中北部",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r5-c3-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "中北部",
+      "season": "一期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r5-c3-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "中北部",
+      "season": "二期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r5-c4-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": 25.0,
+    "value_max": 25.0,
+    "value_raw": "25",
+    "value_component_raw": "25",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "中北部",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r5-c4-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": 25.0,
+    "value_max": 25.0,
+    "value_raw": "25",
+    "value_component_raw": "25",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "中北部",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r5-c5-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期45天／二期30天",
+    "value_min": 30.0,
+    "value_max": 30.0,
+    "value_raw": "30",
+    "value_component_raw": "30",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "中北部",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r5-c5-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "插秧後一期45天／二期30天",
+    "value_min": 30.0,
+    "value_max": 30.0,
+    "value_raw": "30",
+    "value_component_raw": "30",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "中北部",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r5-c6-n-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 6,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": 20.0,
+    "value_max": 20.0,
+    "value_raw": "20",
+    "value_component_raw": "20",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "中北部",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t4-r5-c6-n-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 4,
+    "source_table_caption": "表4、一般水田氮肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 6,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "N",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": 20.0,
+    "value_max": 20.0,
+    "value_raw": "20",
+    "value_component_raw": "20",
+    "unit": "%",
+    "conditions": {
+      "variety": "秈稻",
+      "region_or_soil": "中北部",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r2-c2-磷酐-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "基肥",
+    "value_min": 100.0,
+    "value_max": 100.0,
+    "value_raw": "100",
+    "value_component_raw": "100",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一般地區",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r2-c2-磷酐-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "基肥",
+    "value_min": 100.0,
+    "value_max": 100.0,
+    "value_raw": "100",
+    "value_component_raw": "100",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一般地區",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r2-c3-磷酐-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一般地區",
+      "season": "一期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r2-c3-磷酐-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一般地區",
+      "season": "二期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r2-c4-磷酐-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一般地區",
+      "season": "一期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r2-c4-磷酐-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一般地區",
+      "season": "二期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r2-c5-磷酐-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一般地區",
+      "season": "一期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r2-c5-磷酐-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 2,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一般地區",
+      "season": "二期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r3-c2-磷酐-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "基肥",
+    "value_min": 50.0,
+    "value_max": 50.0,
+    "value_raw": "50",
+    "value_component_raw": "50",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一期(生育 初期低溫)",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r3-c2-磷酐-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "基肥",
+    "value_min": 50.0,
+    "value_max": 50.0,
+    "value_raw": "50",
+    "value_component_raw": "50",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一期(生育 初期低溫)",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r3-c3-磷酐-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": 30.0,
+    "value_max": 30.0,
+    "value_raw": "30",
+    "value_component_raw": "30",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一期(生育 初期低溫)",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r3-c3-磷酐-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": 30.0,
+    "value_max": 30.0,
+    "value_raw": "30",
+    "value_component_raw": "30",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一期(生育 初期低溫)",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r3-c4-磷酐-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": 20.0,
+    "value_max": 20.0,
+    "value_raw": "20",
+    "value_component_raw": "20",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一期(生育 初期低溫)",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r3-c4-磷酐-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": 20.0,
+    "value_max": 20.0,
+    "value_raw": "20",
+    "value_component_raw": "20",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一期(生育 初期低溫)",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r3-c5-磷酐-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一期(生育 初期低溫)",
+      "season": "一期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r3-c5-磷酐-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 3,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一期(生育 初期低溫)",
+      "season": "二期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r4-c2-磷酐-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "基肥",
+    "value_min": 50.0,
+    "value_max": 50.0,
+    "value_raw": "50",
+    "value_component_raw": "50",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "多雨地區",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r4-c2-磷酐-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "基肥",
+    "value_min": 50.0,
+    "value_max": 50.0,
+    "value_raw": "50",
+    "value_component_raw": "50",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "多雨地區",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r4-c3-磷酐-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": 25.0,
+    "value_max": 25.0,
+    "value_raw": "25-50",
+    "value_component_raw": "25",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "多雨地區",
+      "season": "一期作"
+    },
+    "notes": "原表以一期作-二期作順序列出成對分配率",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r4-c3-磷酐-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": 50.0,
+    "value_max": 50.0,
+    "value_raw": "25-50",
+    "value_component_raw": "50",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "多雨地區",
+      "season": "二期作"
+    },
+    "notes": "原表以一期作-二期作順序列出成對分配率",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r4-c4-磷酐-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": 0.0,
+    "value_max": 0.0,
+    "value_raw": "0-25",
+    "value_component_raw": "0",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "多雨地區",
+      "season": "一期作"
+    },
+    "notes": "原表以一期作-二期作順序列出成對分配率",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r4-c4-磷酐-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": 25.0,
+    "value_max": 25.0,
+    "value_raw": "0-25",
+    "value_component_raw": "25",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "多雨地區",
+      "season": "二期作"
+    },
+    "notes": "原表以一期作-二期作順序列出成對分配率",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r4-c5-磷酐-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "多雨地區",
+      "season": "一期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r4-c5-磷酐-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 4,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "磷酐",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "多雨地區",
+      "season": "二期作"
+    },
+    "notes": "原表以 -- 表示該期未列數值；不推定為 0",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r5-c2-氧化鉀-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "氧化鉀",
+    "stage": "基肥",
+    "value_min": 0.0,
+    "value_max": 0.0,
+    "value_raw": "0-40",
+    "value_component_raw": "0",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一般地區",
+      "season": "一期作"
+    },
+    "notes": "原表以一期作-二期作順序列出成對分配率",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r5-c2-氧化鉀-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "氧化鉀",
+    "stage": "基肥",
+    "value_min": 40.0,
+    "value_max": 40.0,
+    "value_raw": "0-40",
+    "value_component_raw": "40",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一般地區",
+      "season": "二期作"
+    },
+    "notes": "原表以一期作-二期作順序列出成對分配率",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r5-c3-氧化鉀-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "氧化鉀",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": 40.0,
+    "value_max": 40.0,
+    "value_raw": "40-0",
+    "value_component_raw": "40",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一般地區",
+      "season": "一期作"
+    },
+    "notes": "原表以一期作-二期作順序列出成對分配率",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r5-c3-氧化鉀-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "氧化鉀",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": 0.0,
+    "value_max": 0.0,
+    "value_raw": "40-0",
+    "value_component_raw": "0",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一般地區",
+      "season": "二期作"
+    },
+    "notes": "原表以一期作-二期作順序列出成對分配率",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r5-c4-氧化鉀-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "氧化鉀",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": 40.0,
+    "value_max": 40.0,
+    "value_raw": "40-60",
+    "value_component_raw": "40",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一般地區",
+      "season": "一期作"
+    },
+    "notes": "原表以一期作-二期作順序列出成對分配率",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r5-c4-氧化鉀-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "氧化鉀",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": 60.0,
+    "value_max": 60.0,
+    "value_raw": "40-60",
+    "value_component_raw": "60",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一般地區",
+      "season": "二期作"
+    },
+    "notes": "原表以一期作-二期作順序列出成對分配率",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r5-c5-氧化鉀-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "氧化鉀",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": 20.0,
+    "value_max": 20.0,
+    "value_raw": "20-0",
+    "value_component_raw": "20",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一般地區",
+      "season": "一期作"
+    },
+    "notes": "原表以一期作-二期作順序列出成對分配率",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r5-c5-氧化鉀-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 5,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "氧化鉀",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": 0.0,
+    "value_max": 0.0,
+    "value_raw": "20-0",
+    "value_component_raw": "0",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一般地區",
+      "season": "二期作"
+    },
+    "notes": "原表以一期作-二期作順序列出成對分配率",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r6-c2-氧化鉀-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 6,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "氧化鉀",
+    "stage": "基肥",
+    "value_min": 20.0,
+    "value_max": 20.0,
+    "value_raw": "20",
+    "value_component_raw": "20",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一期(生育 初期低溫)",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r6-c2-氧化鉀-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 6,
+    "source_column_index": 2,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "氧化鉀",
+    "stage": "基肥",
+    "value_min": 20.0,
+    "value_max": 20.0,
+    "value_raw": "20",
+    "value_component_raw": "20",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一期(生育 初期低溫)",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r6-c3-氧化鉀-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 6,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "氧化鉀",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": 30.0,
+    "value_max": 30.0,
+    "value_raw": "30",
+    "value_component_raw": "30",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一期(生育 初期低溫)",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r6-c3-氧化鉀-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 6,
+    "source_column_index": 3,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "氧化鉀",
+    "stage": "插秧後一期15天／二期10天",
+    "value_min": 30.0,
+    "value_max": 30.0,
+    "value_raw": "30",
+    "value_component_raw": "30",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一期(生育 初期低溫)",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r6-c4-氧化鉀-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 6,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "氧化鉀",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": 30.0,
+    "value_max": 30.0,
+    "value_raw": "30",
+    "value_component_raw": "30",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一期(生育 初期低溫)",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r6-c4-氧化鉀-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 6,
+    "source_column_index": 4,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "氧化鉀",
+    "stage": "插秧後一期30天／二期20天",
+    "value_min": 30.0,
+    "value_max": 30.0,
+    "value_raw": "30",
+    "value_component_raw": "30",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一期(生育 初期低溫)",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r6-c5-氧化鉀-s1",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 6,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "氧化鉀",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": 20.0,
+    "value_max": 20.0,
+    "value_raw": "20",
+    "value_component_raw": "20",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一期(生育 初期低溫)",
+      "season": "一期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t5-r6-c5-氧化鉀-s2",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 5,
+    "source_table_caption": "表5、磷及鉀肥施肥時期及分配率",
+    "source_row_index": 6,
+    "source_column_index": 5,
+    "recommendation_type": "distribution_rate",
+    "nutrient": "氧化鉀",
+    "stage": "幼穗形成期（穗肥）",
+    "value_min": 20.0,
+    "value_max": 20.0,
+    "value_raw": "20",
+    "value_component_raw": "20",
+    "unit": "%",
+    "conditions": {
+      "region_or_soil": "一期(生育 初期低溫)",
+      "season": "二期作"
+    },
+    "notes": "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r1-c3-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 1,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 155.0,
+    "value_max": 155.0,
+    "value_raw": "155",
+    "value_component_raw": "155",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "桃園地區",
+      "season": "一期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 6700.0,
+        "value_raw": "6,700",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "生產管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r1-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 1,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 90.0,
+    "value_max": 90.0,
+    "value_raw": "90",
+    "value_component_raw": "90",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "桃園地區",
+      "season": "一期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 6700.0,
+        "value_raw": "6,700",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "經濟管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r2-c3-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 2,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 155.0,
+    "value_max": 155.0,
+    "value_raw": "155",
+    "value_component_raw": "155",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "桃園地區",
+      "season": "二期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 5200.0,
+        "value_raw": "5,200",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "生產管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r2-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 2,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 90.0,
+    "value_max": 90.0,
+    "value_raw": "90",
+    "value_component_raw": "90",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "桃園地區",
+      "season": "二期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 5200.0,
+        "value_raw": "5,200",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "經濟管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r3-c3-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 3,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 140.0,
+    "value_max": 140.0,
+    "value_raw": "140",
+    "value_component_raw": "140",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "竹苗地區",
+      "season": "一期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 7300.0,
+        "value_raw": "7,300",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "生產管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r3-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 3,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 100.0,
+    "value_max": 100.0,
+    "value_raw": "100",
+    "value_component_raw": "100",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "竹苗地區",
+      "season": "一期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 7300.0,
+        "value_raw": "7,300",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "經濟管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r4-c3-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 4,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 160.0,
+    "value_max": 160.0,
+    "value_raw": "160",
+    "value_component_raw": "160",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "竹苗地區",
+      "season": "二期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 5200.0,
+        "value_raw": "5,200",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "生產管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r4-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 4,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 110.0,
+    "value_max": 110.0,
+    "value_raw": "110",
+    "value_component_raw": "110",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "竹苗地區",
+      "season": "二期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 5200.0,
+        "value_raw": "5,200",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "經濟管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r5-c3-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 5,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 190.0,
+    "value_max": 190.0,
+    "value_raw": "190",
+    "value_component_raw": "190",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "中彰投地區",
+      "season": "一期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 7200.0,
+        "value_raw": "7,200",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "生產管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r5-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 5,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 140.0,
+    "value_max": 140.0,
+    "value_raw": "140",
+    "value_component_raw": "140",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "中彰投地區",
+      "season": "一期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 7200.0,
+        "value_raw": "7,200",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "經濟管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r6-c3-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 6,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 175.0,
+    "value_max": 175.0,
+    "value_raw": "175",
+    "value_component_raw": "175",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "中彰投地區",
+      "season": "二期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 6000.0,
+        "value_raw": "6,000",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "生產管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r6-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 6,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 130.0,
+    "value_max": 130.0,
+    "value_raw": "130",
+    "value_component_raw": "130",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "中彰投地區",
+      "season": "二期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 6000.0,
+        "value_raw": "6,000",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "經濟管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r7-c3-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 7,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 210.0,
+    "value_max": 210.0,
+    "value_raw": "210",
+    "value_component_raw": "210",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "雲嘉南地區",
+      "season": "一期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 7900.0,
+        "value_raw": "7,900",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "生產管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r7-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 7,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 165.0,
+    "value_max": 165.0,
+    "value_raw": "165",
+    "value_component_raw": "165",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "雲嘉南地區",
+      "season": "一期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 7900.0,
+        "value_raw": "7,900",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "經濟管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r8-c3-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 8,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 150.0,
+    "value_max": 150.0,
+    "value_raw": "150",
+    "value_component_raw": "150",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "雲嘉南地區",
+      "season": "二期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 6000.0,
+        "value_raw": "6,000",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "生產管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r8-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 8,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 110.0,
+    "value_max": 110.0,
+    "value_raw": "110",
+    "value_component_raw": "110",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "雲嘉南地區",
+      "season": "二期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 6000.0,
+        "value_raw": "6,000",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "經濟管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r9-c3-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 9,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 160.0,
+    "value_max": 160.0,
+    "value_raw": "160",
+    "value_component_raw": "160",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "高屏北地區",
+      "season": "一期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 9000.0,
+        "value_raw": "9,000",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "生產管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r9-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 9,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 130.0,
+    "value_max": 130.0,
+    "value_raw": "130",
+    "value_component_raw": "130",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "高屏北地區",
+      "season": "一期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 9000.0,
+        "value_raw": "9,000",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "經濟管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r10-c3-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 10,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 130.0,
+    "value_max": 130.0,
+    "value_raw": "130",
+    "value_component_raw": "130",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "高屏北地區",
+      "season": "二期作 #",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 4500.0,
+        "value_raw": "4,500",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "生產管理目標"
+    },
+    "notes": "試驗受病蟲害干擾",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r10-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 10,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 100.0,
+    "value_max": 100.0,
+    "value_raw": "100",
+    "value_component_raw": "100",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "高屏北地區",
+      "season": "二期作 #",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 4500.0,
+        "value_raw": "4,500",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "經濟管理目標"
+    },
+    "notes": "試驗受病蟲害干擾",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r11-c3-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 11,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 160.0,
+    "value_max": 160.0,
+    "value_raw": "160",
+    "value_component_raw": "160",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "恆春半島",
+      "season": "一期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 7500.0,
+        "value_raw": "7,500",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "生產管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r11-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 11,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": 80.0,
+    "value_max": 80.0,
+    "value_raw": "80",
+    "value_component_raw": "80",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "恆春半島",
+      "season": "一期作",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": 7500.0,
+        "value_raw": "7,500",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "經濟管理目標"
+    },
+    "notes": "",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r12-c3-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 12,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "恆春半島",
+      "season": "二期作 #",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": null,
+        "value_raw": "--",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "生產管理目標"
+    },
+    "notes": "試驗受病蟲害干擾",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t6-r12-c4-n",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 6,
+    "source_table_caption": "表6、西部地區水稻氮肥推薦量與目標產量(台南11號)",
+    "source_row_index": 12,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "N",
+    "stage": "全期推薦量",
+    "value_min": null,
+    "value_max": null,
+    "value_raw": "--",
+    "value_component_raw": "--",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "region": "恆春半島",
+      "season": "二期作 #",
+      "variety": "台南11號",
+      "target_yield": {
+        "value": null,
+        "value_raw": "--",
+        "unit": "公斤/公頃"
+      },
+      "management_target": "經濟管理目標"
+    },
+    "notes": "試驗受病蟲害干擾",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "not_specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r3-c2-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 3,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 20.0,
+    "value_max": 20.0,
+    "value_raw": "20",
+    "value_component_raw": "20",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "≤6.5",
+          "range": {
+            "min": null,
+            "max": 6.5,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "≤35",
+          "range": {
+            "min": null,
+            "max": 35.0,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "≤140",
+          "range": {
+            "min": null,
+            "max": 140.0,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 20-100，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r3-c2-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 3,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 100.0,
+    "value_max": 100.0,
+    "value_raw": "100",
+    "value_component_raw": "100",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "≤6.5",
+          "range": {
+            "min": null,
+            "max": 6.5,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "≤35",
+          "range": {
+            "min": null,
+            "max": 35.0,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "≤140",
+          "range": {
+            "min": null,
+            "max": 140.0,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 20-100，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r3-c3-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 3,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 20.0,
+    "value_max": 20.0,
+    "value_raw": "20",
+    "value_component_raw": "20",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "≤6.5",
+          "range": {
+            "min": null,
+            "max": 6.5,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "≤35",
+          "range": {
+            "min": null,
+            "max": 35.0,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "140-200",
+          "range": {
+            "min": 140.0,
+            "max": 200.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 20-65，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r3-c3-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 3,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 65.0,
+    "value_max": 65.0,
+    "value_raw": "65",
+    "value_component_raw": "65",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "≤6.5",
+          "range": {
+            "min": null,
+            "max": 6.5,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "≤35",
+          "range": {
+            "min": null,
+            "max": 35.0,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "140-200",
+          "range": {
+            "min": 140.0,
+            "max": 200.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 20-65，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r3-c4-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 3,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 20.0,
+    "value_max": 20.0,
+    "value_raw": "20",
+    "value_component_raw": "20",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "≤6.5",
+          "range": {
+            "min": null,
+            "max": 6.5,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "≤35",
+          "range": {
+            "min": null,
+            "max": 35.0,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">200",
+          "range": {
+            "min": 200.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 20-0，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r3-c4-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 3,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 0.0,
+    "value_max": 0.0,
+    "value_raw": "0",
+    "value_component_raw": "0",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "≤6.5",
+          "range": {
+            "min": null,
+            "max": 6.5,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "≤35",
+          "range": {
+            "min": null,
+            "max": 35.0,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">200",
+          "range": {
+            "min": 200.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 20-0，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r4-c2-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 4,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 0.0,
+    "value_max": 0.0,
+    "value_raw": "0",
+    "value_component_raw": "0",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "≤6.5",
+          "range": {
+            "min": null,
+            "max": 6.5,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">35",
+          "range": {
+            "min": 35.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "≤140",
+          "range": {
+            "min": null,
+            "max": 140.0,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 0-100，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r4-c2-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 4,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 100.0,
+    "value_max": 100.0,
+    "value_raw": "100",
+    "value_component_raw": "100",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "≤6.5",
+          "range": {
+            "min": null,
+            "max": 6.5,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">35",
+          "range": {
+            "min": 35.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "≤140",
+          "range": {
+            "min": null,
+            "max": 140.0,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 0-100，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r4-c3-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 4,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 0.0,
+    "value_max": 0.0,
+    "value_raw": "0",
+    "value_component_raw": "0",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "≤6.5",
+          "range": {
+            "min": null,
+            "max": 6.5,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">35",
+          "range": {
+            "min": 35.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "140-200",
+          "range": {
+            "min": 140.0,
+            "max": 200.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 0-65，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r4-c3-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 4,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 65.0,
+    "value_max": 65.0,
+    "value_raw": "65",
+    "value_component_raw": "65",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "≤6.5",
+          "range": {
+            "min": null,
+            "max": 6.5,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">35",
+          "range": {
+            "min": 35.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "140-200",
+          "range": {
+            "min": 140.0,
+            "max": 200.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 0-65，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r4-c4-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 4,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 0.0,
+    "value_max": 0.0,
+    "value_raw": "0",
+    "value_component_raw": "0",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "≤6.5",
+          "range": {
+            "min": null,
+            "max": 6.5,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">35",
+          "range": {
+            "min": 35.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">200",
+          "range": {
+            "min": 200.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 0-0，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r4-c4-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 4,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 0.0,
+    "value_max": 0.0,
+    "value_raw": "0",
+    "value_component_raw": "0",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "≤6.5",
+          "range": {
+            "min": null,
+            "max": 6.5,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">35",
+          "range": {
+            "min": 35.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">200",
+          "range": {
+            "min": 200.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 0-0，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r5-c2-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 5,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 65.0,
+    "value_max": 65.0,
+    "value_raw": "65",
+    "value_component_raw": "65",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "<35",
+          "range": {
+            "min": null,
+            "max": 35.0,
+            "min_inclusive": null,
+            "max_inclusive": false
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "≤140",
+          "range": {
+            "min": null,
+            "max": 140.0,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 65-100，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r5-c2-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 5,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 100.0,
+    "value_max": 100.0,
+    "value_raw": "100",
+    "value_component_raw": "100",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "<35",
+          "range": {
+            "min": null,
+            "max": 35.0,
+            "min_inclusive": null,
+            "max_inclusive": false
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "≤140",
+          "range": {
+            "min": null,
+            "max": 140.0,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 65-100，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r5-c3-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 5,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 65.0,
+    "value_max": 65.0,
+    "value_raw": "65",
+    "value_component_raw": "65",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "<35",
+          "range": {
+            "min": null,
+            "max": 35.0,
+            "min_inclusive": null,
+            "max_inclusive": false
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "140-200",
+          "range": {
+            "min": 140.0,
+            "max": 200.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 65-65，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r5-c3-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 5,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 65.0,
+    "value_max": 65.0,
+    "value_raw": "65",
+    "value_component_raw": "65",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "<35",
+          "range": {
+            "min": null,
+            "max": 35.0,
+            "min_inclusive": null,
+            "max_inclusive": false
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "140-200",
+          "range": {
+            "min": 140.0,
+            "max": 200.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 65-65，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r5-c4-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 5,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 65.0,
+    "value_max": 65.0,
+    "value_raw": "65",
+    "value_component_raw": "65",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "<35",
+          "range": {
+            "min": null,
+            "max": 35.0,
+            "min_inclusive": null,
+            "max_inclusive": false
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">200",
+          "range": {
+            "min": 200.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 65-0，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r5-c4-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 5,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 0.0,
+    "value_max": 0.0,
+    "value_raw": "0",
+    "value_component_raw": "0",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "<35",
+          "range": {
+            "min": null,
+            "max": 35.0,
+            "min_inclusive": null,
+            "max_inclusive": false
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">200",
+          "range": {
+            "min": 200.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 65-0，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r6-c2-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 6,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 45.0,
+    "value_max": 45.0,
+    "value_raw": "45",
+    "value_component_raw": "45",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "35-55",
+          "range": {
+            "min": 35.0,
+            "max": 55.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "≤140",
+          "range": {
+            "min": null,
+            "max": 140.0,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 45-100，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r6-c2-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 6,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 100.0,
+    "value_max": 100.0,
+    "value_raw": "100",
+    "value_component_raw": "100",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "35-55",
+          "range": {
+            "min": 35.0,
+            "max": 55.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "≤140",
+          "range": {
+            "min": null,
+            "max": 140.0,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 45-100，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r6-c3-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 6,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 45.0,
+    "value_max": 45.0,
+    "value_raw": "45",
+    "value_component_raw": "45",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "35-55",
+          "range": {
+            "min": 35.0,
+            "max": 55.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "140-200",
+          "range": {
+            "min": 140.0,
+            "max": 200.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 45-65，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r6-c3-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 6,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 65.0,
+    "value_max": 65.0,
+    "value_raw": "65",
+    "value_component_raw": "65",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "35-55",
+          "range": {
+            "min": 35.0,
+            "max": 55.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "140-200",
+          "range": {
+            "min": 140.0,
+            "max": 200.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 45-65，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r6-c4-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 6,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 45.0,
+    "value_max": 45.0,
+    "value_raw": "45",
+    "value_component_raw": "45",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "35-55",
+          "range": {
+            "min": 35.0,
+            "max": 55.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">200",
+          "range": {
+            "min": 200.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 45-0，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r6-c4-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 6,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 0.0,
+    "value_max": 0.0,
+    "value_raw": "0",
+    "value_component_raw": "0",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "35-55",
+          "range": {
+            "min": 35.0,
+            "max": 55.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">200",
+          "range": {
+            "min": 200.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 45-0，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r7-c2-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 7,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 0.0,
+    "value_max": 0.0,
+    "value_raw": "0",
+    "value_component_raw": "0",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">55",
+          "range": {
+            "min": 55.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "≤140",
+          "range": {
+            "min": null,
+            "max": 140.0,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 0-100，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r7-c2-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 7,
+    "source_column_index": 2,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 100.0,
+    "value_max": 100.0,
+    "value_raw": "100",
+    "value_component_raw": "100",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">55",
+          "range": {
+            "min": 55.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "≤140",
+          "range": {
+            "min": null,
+            "max": 140.0,
+            "min_inclusive": null,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 0-100，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r7-c3-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 7,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 0.0,
+    "value_max": 0.0,
+    "value_raw": "0",
+    "value_component_raw": "0",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">55",
+          "range": {
+            "min": 55.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "140-200",
+          "range": {
+            "min": 140.0,
+            "max": 200.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 0-65，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r7-c3-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 7,
+    "source_column_index": 3,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 65.0,
+    "value_max": 65.0,
+    "value_raw": "65",
+    "value_component_raw": "65",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">55",
+          "range": {
+            "min": 55.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": "140-200",
+          "range": {
+            "min": 140.0,
+            "max": 200.0,
+            "min_inclusive": true,
+            "max_inclusive": true
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 0-65，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r7-c4-p2o5",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 7,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "P2O5",
+    "stage": "全期推薦量",
+    "value_min": 0.0,
+    "value_max": 0.0,
+    "value_raw": "0",
+    "value_component_raw": "0",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">55",
+          "range": {
+            "min": 55.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">200",
+          "range": {
+            "min": 200.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 0-0，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  },
+  {
+    "recommendation_id": "rice-t7-r7-c4-k2o",
+    "web_id": 1,
+    "crop_name": "水稻",
+    "source_table_ordinal": 7,
+    "source_table_caption": "表7、以孟立克3號法為土壤磷鉀檢測方法之水稻磷鉀肥推薦量",
+    "source_row_index": 7,
+    "source_column_index": 4,
+    "recommendation_type": "amount",
+    "nutrient": "K2O",
+    "stage": "全期推薦量",
+    "value_min": 0.0,
+    "value_max": 0.0,
+    "value_raw": "0",
+    "value_component_raw": "0",
+    "unit": "公斤/公頃",
+    "conditions": {
+      "soil_tests": [
+        {
+          "analyte": "pH",
+          "range_raw": "> 6.5",
+          "range": {
+            "min": 6.5,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "磷",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">55",
+          "range": {
+            "min": 55.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        },
+        {
+          "analyte": "鉀",
+          "method": "孟立克第3號法",
+          "unit": "mg/kg",
+          "range_raw": ">200",
+          "range": {
+            "min": 200.0,
+            "max": null,
+            "min_inclusive": false,
+            "max_inclusive": null
+          }
+        }
+      ]
+    },
+    "notes": "原表成對數值 0-0，順序為 P2O5-K2O",
+    "source": "official_web",
+    "verification_status": "pending_source_review",
+    "value_status": "specified"
+  }
+]

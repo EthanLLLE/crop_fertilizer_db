@@ -17,7 +17,7 @@ def read_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def validate_local_inputs(entries, source_tables, preferred_tables, issues) -> None:
+def validate_local_inputs(entries, source_tables, preferred_tables, issues, recommendations) -> None:
     if len(entries) != 127:
         raise RuntimeError(f"Expected 127 entries, found {len(entries)}")
     if len({entry["web_id"] for entry in entries}) != 127:
@@ -30,6 +30,11 @@ def validate_local_inputs(entries, source_tables, preferred_tables, issues) -> N
         raise RuntimeError("At least one preferred entry has an incomplete core section")
     if len(source_tables) != 158 or len(preferred_tables) != 159 or len(issues) != 6:
         raise RuntimeError("Generated source counts do not match the validated package")
+    if len(recommendations) != 164 or any(
+        row["web_id"] != 1 or row["verification_status"] != "pending_source_review"
+        for row in recommendations
+    ):
+        raise RuntimeError("Structured pilot must contain 164 pending rice recommendation rows")
 
 
 def import_data(database_url: str) -> dict[str, int]:
@@ -41,7 +46,8 @@ def import_data(database_url: str) -> dict[str, int]:
     source_tables = read_json(ROOT / "output/data/tables.json")
     preferred_tables = read_json(ROOT / "output/data/preferred_tables.json")
     issues = read_json(ROOT / "output/reports/source_differences.json")
-    validate_local_inputs(entries, source_tables, preferred_tables, issues)
+    recommendations = read_json(ROOT / "output/data/fertilizer_recommendations.json")
+    validate_local_inputs(entries, source_tables, preferred_tables, issues, recommendations)
 
     schema_sql = (ROOT / "database/001_schema.sql").read_text(encoding="utf-8")
     with psycopg.connect(database_url, connect_timeout=20) as connection:
@@ -53,7 +59,8 @@ def import_data(database_url: str) -> dict[str, int]:
                 if statement.strip():
                     cursor.execute(statement)
             cursor.execute(
-                """TRUNCATE fertilizer.data_quality_issues,
+                """TRUNCATE fertilizer.fertilizer_recommendations,
+                   fertilizer.data_quality_issues,
                    fertilizer.preferred_tables, fertilizer.source_tables,
                    fertilizer.handbook_entries, fertilizer.categories,
                    fertilizer.publications RESTART IDENTITY CASCADE"""
@@ -124,11 +131,36 @@ def import_data(database_url: str) -> dict[str, int]:
                      issue["resolution"], issue["printed_page"], issue["pdf_page"]),
                 )
 
+            for row in recommendations:
+                cursor.execute(
+                    "SELECT table_id FROM fertilizer.preferred_tables WHERE entry_id=%s AND ordinal=%s",
+                    (entry_ids[row["web_id"]], row["source_table_ordinal"]),
+                )
+                source_table_id = cursor.fetchone()
+                if source_table_id is None:
+                    raise RuntimeError(f"Missing preferred source table for {row['recommendation_id']}")
+                cursor.execute(
+                    """INSERT INTO fertilizer.fertilizer_recommendations
+                    (recommendation_id,entry_id,source_table_id,source_row_index,source_column_index,
+                     recommendation_type,nutrient,stage,value_min,value_max,value_raw,value_component_raw,unit,
+                     conditions,notes,source,verification_status,value_status)
+                    VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
+                    (row["recommendation_id"], entry_ids[row["web_id"]], source_table_id[0],
+                     row["source_row_index"], row["source_column_index"], row["recommendation_type"],
+                     row["nutrient"], row["stage"], row["value_min"], row["value_max"],
+                     row["value_raw"], row["value_component_raw"], row["unit"],
+                     Jsonb(row["conditions"]), row["notes"],
+                     row["source"], row["verification_status"], row["value_status"]),
+                )
+
             checks = {
                 "categories": ("SELECT count(*) FROM fertilizer.categories", 12),
                 "entries": ("SELECT count(*) FROM fertilizer.handbook_entries", 127),
                 "source_tables": ("SELECT count(*) FROM fertilizer.source_tables", 158),
                 "preferred_tables": ("SELECT count(*) FROM fertilizer.preferred_tables", 159),
+                "structured_recommendations": (
+                    "SELECT count(*) FROM fertilizer.fertilizer_recommendations", len(recommendations)
+                ),
                 "pdf_verified": (
                     "SELECT count(*) FROM fertilizer.handbook_entries WHERE review_status='pdf_verified'", 6
                 ),
@@ -156,9 +188,12 @@ def main() -> int:
     source_tables = read_json(ROOT / "output/data/tables.json")
     preferred_tables = read_json(ROOT / "output/data/preferred_tables.json")
     issues = read_json(ROOT / "output/reports/source_differences.json")
-    validate_local_inputs(entries, source_tables, preferred_tables, issues)
+    recommendations = read_json(ROOT / "output/data/fertilizer_recommendations.json")
+    validate_local_inputs(entries, source_tables, preferred_tables, issues, recommendations)
     if args.check_inputs:
-        print("Local inputs passed: 127 entries, 158 source tables, 159 preferred tables, 6 issues")
+        print(json.dumps({"entries": len(entries), "source_tables": len(source_tables),
+                          "preferred_tables": len(preferred_tables), "issues": len(issues),
+                          "structured_recommendations": len(recommendations)}, ensure_ascii=False))
         return 0
 
     from dotenv import load_dotenv

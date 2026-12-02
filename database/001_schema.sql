@@ -76,10 +76,37 @@ CREATE TABLE IF NOT EXISTS data_quality_issues (
     pdf_page integer
 );
 
+CREATE TABLE IF NOT EXISTS fertilizer_recommendations (
+    recommendation_id text PRIMARY KEY,
+    entry_id bigint NOT NULL REFERENCES handbook_entries(entry_id) ON DELETE CASCADE,
+    source_table_id bigint NOT NULL REFERENCES preferred_tables(table_id),
+    source_row_index integer NOT NULL CHECK (source_row_index >= 0),
+    source_column_index integer NOT NULL CHECK (source_column_index >= 0),
+    recommendation_type text NOT NULL CHECK (recommendation_type IN ('amount', 'distribution_rate')),
+    nutrient text NOT NULL,
+    stage text NOT NULL,
+    value_min numeric,
+    value_max numeric,
+    value_raw text NOT NULL,
+    value_component_raw text NOT NULL,
+    unit text,
+    conditions jsonb NOT NULL CHECK (jsonb_typeof(conditions) = 'object'),
+    notes text NOT NULL DEFAULT '',
+    source text NOT NULL CHECK (source IN ('official_web', 'pdf_verified_overlay')),
+    verification_status text NOT NULL CHECK (verification_status IN ('pending_source_review', 'source_verified')),
+    value_status text NOT NULL CHECK (value_status IN ('specified', 'not_specified')),
+    CHECK ((value_status = 'specified' AND value_min IS NOT NULL AND value_max IS NOT NULL)
+        OR (value_status = 'not_specified' AND value_min IS NULL AND value_max IS NULL))
+);
+
 CREATE INDEX IF NOT EXISTS idx_entries_category ON handbook_entries(category_id, entry_order);
 CREATE INDEX IF NOT EXISTS idx_entries_crop_name ON handbook_entries(crop_name);
 CREATE INDEX IF NOT EXISTS idx_entries_review_status ON handbook_entries(review_status);
 CREATE INDEX IF NOT EXISTS idx_preferred_tables_entry ON preferred_tables(entry_id);
+CREATE INDEX IF NOT EXISTS idx_recommendations_entry_nutrient
+    ON fertilizer_recommendations(entry_id, nutrient, recommendation_type);
+CREATE INDEX IF NOT EXISTS idx_recommendations_conditions
+    ON fertilizer_recommendations USING gin(conditions);
 
 CREATE OR REPLACE VIEW v_agent_categories AS
 SELECT c.sort_order AS category_order, c.name AS category,
@@ -111,8 +138,20 @@ SELECT e.web_id, e.crop_name, q.severity, q.reason, q.resolution,
 FROM data_quality_issues q
 JOIN handbook_entries e ON e.entry_id = q.entry_id;
 
+CREATE OR REPLACE VIEW v_agent_fertilizer_recommendations AS
+SELECT r.recommendation_id, e.web_id, e.crop_name, r.nutrient,
+       r.recommendation_type, r.stage, r.value_min, r.value_max,
+       r.value_raw, r.value_component_raw, r.unit, r.conditions, r.notes, r.source,
+       r.verification_status, r.value_status,
+       t.ordinal AS source_table_ordinal, t.caption AS source_table_caption,
+       r.source_row_index, r.source_column_index
+FROM fertilizer_recommendations r
+JOIN handbook_entries e ON e.entry_id = r.entry_id
+JOIN preferred_tables t ON t.table_id = r.source_table_id;
+
 COMMENT ON SCHEMA fertilizer IS '作物施肥手冊第七版：12類、127種作物。';
 COMMENT ON VIEW v_agent_crop_knowledge IS 'MaiAgent主要查詢檢視表；包含作物栽培、土壤適應性及施肥要點。';
 COMMENT ON VIEW v_agent_fertilizer_tables IS 'MaiAgent施肥表查詢檢視表；grid為二維JSON陣列，table_text可供文字搜尋。';
 COMMENT ON VIEW v_agent_data_quality IS '六筆已知網頁與PDF差異及其校正依據。';
+COMMENT ON VIEW v_agent_fertilizer_recommendations IS '結構化施肥推薦試點；目前為水稻第1至7表。pending_source_review不可視為已核實推薦。';
 COMMENT ON COLUMN v_agent_crop_knowledge.review_status IS 'pdf_verified表示已對照PDF；web_extracted表示僅完成官方網頁結構擷取。';

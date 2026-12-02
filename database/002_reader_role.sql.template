@@ -9,3 +9,4 @@
 -- GRANT SELECT ON fertilizer.v_agent_crop_knowledge TO maiagent_reader;
 -- GRANT SELECT ON fertilizer.v_agent_fertilizer_tables TO maiagent_reader;
 -- GRANT SELECT ON fertilizer.v_agent_data_quality TO maiagent_reader;
+-- GRANT SELECT ON fertilizer.v_agent_fertilizer_recommendations TO maiagent_reader;

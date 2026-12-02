@@ -18,6 +18,7 @@ class SupabasePackageTests(unittest.TestCase):
         for view in (
             "v_agent_categories", "v_agent_crop_knowledge",
             "v_agent_fertilizer_tables", "v_agent_data_quality",
+            "v_agent_fertilizer_recommendations",
         ):
             self.assertIn(view, schema)
         for sqlite_only in ("PRAGMA", "fts5", "AUTOINCREMENT"):
@@ -35,7 +36,10 @@ class SupabasePackageTests(unittest.TestCase):
         source = json.loads((ROOT / "output/data/tables.json").read_text(encoding="utf-8"))
         preferred = json.loads((ROOT / "output/data/preferred_tables.json").read_text(encoding="utf-8"))
         issues = json.loads((ROOT / "output/reports/source_differences.json").read_text(encoding="utf-8"))
+        recommendations = json.loads((ROOT / "output/data/fertilizer_recommendations.json").read_text(encoding="utf-8"))
         self.assertEqual((len(entries), len(source), len(preferred), len(issues)), (127, 158, 159, 6))
+        self.assertEqual(len(recommendations), 164)
+        self.assertEqual({row["web_id"] for row in recommendations}, {1})
 
     def test_reader_configuration_has_no_write_grants(self):
         script = (ROOT / "src/configure_maiagent_reader.py").read_text(encoding="utf-8")
@@ -49,6 +53,7 @@ class SupabasePackageTests(unittest.TestCase):
         later = (ROOT / "scripts/prepare_maiagent_connection.ps1").read_text(encoding="utf-8")
         self.assertNotIn("configure_maiagent_reader.py", deploy)
         self.assertIn("configure_maiagent_reader.py", later)
+        self.assertIn("v_agent_fertilizer_recommendations", (ROOT / "src/configure_maiagent_reader.py").read_text(encoding="utf-8"))
 
     def test_powershell_scripts_are_ascii_for_windows_powershell_51(self):
         for path in (ROOT / "scripts").glob("*.ps1"):

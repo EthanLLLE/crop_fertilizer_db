@@ -72,6 +72,7 @@ Set-ExecutionPolicy -Scope Process Bypass
 | crops | 127 |
 | source tables | 158 |
 | preferred tables | 159 |
+| structured recommendations | 164 (rice pilot) |
 | PDF verified | 6 |
 | incomplete crops | 0 |
 

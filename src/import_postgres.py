@@ -10,6 +10,11 @@ from pathlib import Path
 
 
 
+from structure_coverage import build_explicit_conditions
+from structure_batch_four import build_batch_four_cultivation, build_batch_four_fertilizer
+from structure_batch_three import build_batch_three_cultivation, build_batch_three_fertilizer
+from structure_batch_two import build_batch_two_cultivation, build_batch_two_fertilizer
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -17,7 +22,7 @@ def read_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def validate_local_inputs(entries, source_tables, preferred_tables, issues, recommendations) -> None:
+def validate_local_inputs(entries, source_tables, preferred_tables, issues, recommendations, cultivation) -> None:
     if len(entries) != 127:
         raise RuntimeError(f"Expected 127 entries, found {len(entries)}")
     if len({entry["web_id"] for entry in entries}) != 127:
@@ -30,11 +35,43 @@ def validate_local_inputs(entries, source_tables, preferred_tables, issues, reco
         raise RuntimeError("At least one preferred entry has an incomplete core section")
     if len(source_tables) != 158 or len(preferred_tables) != 159 or len(issues) != 6:
         raise RuntimeError("Generated source counts do not match the validated package")
-    if len(recommendations) != 164 or any(
-        row["web_id"] != 1 or row["verification_status"] != "pending_source_review"
-        for row in recommendations
-    ):
-        raise RuntimeError("Structured pilot must contain 164 pending rice recommendation rows")
+    entry_by_id = {entry["web_id"]: entry for entry in entries}
+    table_by_key = {(table["web_id"], table["ordinal"]): table for table in preferred_tables}
+    for row in recommendations:
+        table = table_by_key.get((row["web_id"], row["source_table_ordinal"]))
+        grid = table["grid"] if table else []
+        i, j = row["source_row_index"], row["source_column_index"]
+        if not (0 <= i < len(grid) and 0 <= j < len(grid[i])
+                and grid[i][j].strip() == row["value_raw"].strip()):
+            raise RuntimeError(f"Unresolved fertilizer citation: {row['recommendation_id']}")
+    for row in cultivation:
+        field = row["source_field"]
+        if field == "preferred_tables":
+            table = table_by_key.get((row["web_id"], row["rule"]["source_table_ordinal"]))
+            matches = (table and row["source_excerpt"] == table["caption"]
+                       and row["rule"]["grid"] == table["grid"])
+        else:
+            matches = (field in {"cultivation_notes", "soil_adaptation", "fertilization_notes"}
+                       and row["source_excerpt"] in entry_by_id[row["web_id"]][field])
+        if not matches:
+            raise RuntimeError(f"Unresolved cultivation citation: {row['rule_id']}")
+
+    from collections import Counter
+
+    fertilizer_counts = Counter({1: 124, 3: 26, 132: 20, 137: 16, 138: 16, 156: 12, 34: 33})
+    fertilizer_counts.update(row["web_id"] for row in build_batch_two_fertilizer(preferred_tables))
+    cultivation_counts = Counter({3: 6, 132: 8, 137: 5, 138: 4, 156: 4, 34: 5})
+    cultivation_counts.update(row["web_id"] for row in build_batch_two_cultivation(entries))
+    fertilizer_counts.update(row["web_id"] for row in build_batch_three_fertilizer(entries, preferred_tables))
+    cultivation_counts.update(row["web_id"] for row in build_batch_three_cultivation(entries))
+    fertilizer_counts.update(row["web_id"] for row in build_batch_four_fertilizer(entries, preferred_tables))
+    cultivation_counts.update(row["web_id"] for row in build_batch_four_cultivation(entries, preferred_tables))
+    cultivation_counts.update(row["web_id"] for row in build_explicit_conditions(entries))
+    if Counter(row["web_id"] for row in recommendations) != fertilizer_counts:
+        raise RuntimeError("Unexpected fertilizer recommendation coverage")
+    if Counter(row["web_id"] for row in cultivation) != cultivation_counts:
+        raise RuntimeError("Unexpected cultivation recommendation coverage")
+
 
 
 def import_data(database_url: str) -> dict[str, int]:
@@ -47,7 +84,8 @@ def import_data(database_url: str) -> dict[str, int]:
     preferred_tables = read_json(ROOT / "output/data/preferred_tables.json")
     issues = read_json(ROOT / "output/reports/source_differences.json")
     recommendations = read_json(ROOT / "output/data/fertilizer_recommendations.json")
-    validate_local_inputs(entries, source_tables, preferred_tables, issues, recommendations)
+    cultivation = read_json(ROOT / "output/data/cultivation_recommendations.json")
+    validate_local_inputs(entries, source_tables, preferred_tables, issues, recommendations, cultivation)
 
     schema_sql = (ROOT / "database/001_schema.sql").read_text(encoding="utf-8")
     with psycopg.connect(database_url, connect_timeout=20) as connection:
@@ -59,7 +97,7 @@ def import_data(database_url: str) -> dict[str, int]:
                 if statement.strip():
                     cursor.execute(statement)
             cursor.execute(
-                """TRUNCATE fertilizer.fertilizer_recommendations,
+                """TRUNCATE fertilizer.cultivation_recommendations, fertilizer.fertilizer_recommendations,
                    fertilizer.data_quality_issues,
                    fertilizer.preferred_tables, fertilizer.source_tables,
                    fertilizer.handbook_entries, fertilizer.categories,
@@ -153,7 +191,19 @@ def import_data(database_url: str) -> dict[str, int]:
                      row["source"], row["verification_status"], row["value_status"]),
                 )
 
+            cursor.executemany(
+                """INSERT INTO fertilizer.cultivation_recommendations
+                (rule_id, web_id, rule_type, source_field, source_excerpt, rule,
+                 pdf_page, printed_page, verification_status)
+                VALUES (%s,%s,%s,%s,%s,%s,%s,%s,%s)""",
+                [(r["rule_id"], r["web_id"], r["rule_type"], r["source_field"],
+                  r["source_excerpt"], Jsonb(r["rule"]), r["pdf_page"],
+                  r["printed_page"], r["verification_status"]) for r in cultivation],
+            )
             checks = {
+                "cultivation_recommendations": (
+                    "SELECT count(*) FROM fertilizer.cultivation_recommendations", len(cultivation)
+                ),
                 "categories": ("SELECT count(*) FROM fertilizer.categories", 12),
                 "entries": ("SELECT count(*) FROM fertilizer.handbook_entries", 127),
                 "source_tables": ("SELECT count(*) FROM fertilizer.source_tables", 158),
@@ -189,10 +239,12 @@ def main() -> int:
     preferred_tables = read_json(ROOT / "output/data/preferred_tables.json")
     issues = read_json(ROOT / "output/reports/source_differences.json")
     recommendations = read_json(ROOT / "output/data/fertilizer_recommendations.json")
-    validate_local_inputs(entries, source_tables, preferred_tables, issues, recommendations)
+    cultivation = read_json(ROOT / "output/data/cultivation_recommendations.json")
+    validate_local_inputs(entries, source_tables, preferred_tables, issues, recommendations, cultivation)
     if args.check_inputs:
         print(json.dumps({"entries": len(entries), "source_tables": len(source_tables),
                           "preferred_tables": len(preferred_tables), "issues": len(issues),
+                          "cultivation_recommendations": len(cultivation),
                           "structured_recommendations": len(recommendations)}, ensure_ascii=False))
         return 0
 

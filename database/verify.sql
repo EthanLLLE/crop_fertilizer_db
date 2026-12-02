@@ -11,3 +11,4 @@ FROM fertilizer.handbook_entries WHERE review_status = 'pdf_verified';
 SELECT count(*) AS incomplete_crop_count
 FROM fertilizer.handbook_entries
 WHERE cultivation_notes = '' OR soil_adaptation = '' OR fertilization_notes = '';
+SELECT count(*) AS cultivation_recommendation_count FROM fertilizer.cultivation_recommendations;

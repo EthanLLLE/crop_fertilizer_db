@@ -155,3 +155,34 @@ COMMENT ON VIEW v_agent_fertilizer_tables IS 'MaiAgent施肥表查詢檢視表�
 COMMENT ON VIEW v_agent_data_quality IS '六筆已知網頁與PDF差異及其校正依據。';
 COMMENT ON VIEW v_agent_fertilizer_recommendations IS '結構化施肥推薦試點；目前為水稻第1至7表。pending_source_review不可視為已核實推薦。';
 COMMENT ON COLUMN v_agent_crop_knowledge.review_status IS 'pdf_verified表示已對照PDF；web_extracted表示僅完成官方網頁結構擷取。';
+
+CREATE TABLE IF NOT EXISTS cultivation_recommendations (
+    rule_id text PRIMARY KEY,
+    web_id integer NOT NULL REFERENCES handbook_entries(web_id),
+    rule_type text NOT NULL,
+    source_field text NOT NULL,
+    source_excerpt text NOT NULL,
+    rule jsonb NOT NULL CHECK (jsonb_typeof(rule) = 'object'),
+    pdf_page integer,
+    printed_page integer,
+    verification_status text NOT NULL CHECK (verification_status IN ('pending_source_review', 'source_verified'))
+);
+
+CREATE OR REPLACE VIEW v_agent_cultivation_recommendations AS
+SELECT r.*, e.crop_name
+FROM cultivation_recommendations r JOIN handbook_entries e USING (web_id);
+
+CREATE OR REPLACE VIEW v_agent_fertilizer_amounts AS
+SELECT recommendation_id AS record_id, web_id, crop_name, nutrient, stage,
+       value_min, value_max, unit, conditions, source_table_ordinal,
+       NULL::text AS source_field, NULL::text AS source_excerpt, verification_status
+FROM v_agent_fertilizer_recommendations
+WHERE recommendation_type = 'amount'
+UNION ALL
+SELECT r.rule_id || '-' || n.key, r.web_id, r.crop_name, n.key, '全期推薦量',
+       (n.value->>0)::numeric, (n.value->>1)::numeric, r.rule->>'unit',
+       r.rule - 'amounts' - 'concentrations' - 'unit', NULL,
+       r.source_field, r.source_excerpt, r.verification_status
+FROM v_agent_cultivation_recommendations r
+CROSS JOIN LATERAL jsonb_each(COALESCE(r.rule->'amounts', r.rule->'concentrations', '{}'::jsonb)) n
+WHERE r.rule_type = 'fertilizer-text';

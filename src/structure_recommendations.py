@@ -67,25 +67,6 @@ def _record(
     }
 
 
-def _distribution_records(table: dict[str, Any], row: int, column: int,
-                          nutrient: str, stage: str, raw: str,
-                          conditions: dict[str, Any]) -> list[dict[str, Any]]:
-    """Expand season-paired rate cells to one exact percentage per season."""
-    seasons = (("一期作", "-s1"), ("二期作", "-s2"))
-    value = raw.strip()
-    pair = re.fullmatch(r"(\d+(?:\.\d+)?)\s*[-–—]\s*(\d+(?:\.\d+)?)", value)
-    values = (pair.group(1), pair.group(2)) if pair else (value, value)
-    notes = ("原表以一期作-二期作順序列出成對分配率" if pair else
-             "原表表頭成對列示兩期；單一率值暫套用至兩期，待PDF人工核對")
-    if value == "--":
-        notes = "原表以 -- 表示該期未列數值；不推定為 0"
-    return [
-        _record(table, row, column, nutrient, "distribution_rate", stage, values[i], "%",
-                {**conditions, "season": season}, notes, suffix, source_raw=value)
-        for i, (season, suffix) in enumerate(seasons)
-    ]
-
-
 def build_rice_recommendations(tables: list[dict[str, Any]]) -> list[dict[str, Any]]:
     """Normalize rice tables 1-7 while retaining exact row/cell provenance."""
     rice = {t["ordinal"]: t for t in tables if t.get("web_id") == 1}
@@ -96,18 +77,34 @@ def build_rice_recommendations(tables: list[dict[str, Any]]) -> list[dict[str, A
     # Table 1: seedling and main-field N recommendation amounts.
     table = rice[1]
     grid = table["grid"]
+    # Older official handbook explicitly states the unit for these matching rows.
+    unit_evidence = "https://www.tydares.gov.tw/upload/tydares/files/web_structure/4434/soil1.pdf#page=16"
+    corroborated = {
+        ("粳稻", "中、南、東部", "一期作", "110-140"),
+        ("粳稻", "中、南、東部", "二期作", "90-120"),
+        ("粳稻", "北部", "一期作", "100-120"),
+        ("粳稻", "北部", "二期作", "90-110"),
+        ("秈稻", "中、南、東部", "一期作", "130-150"),
+        ("秈稻", "中、南、東部", "二期作", "100-120"),
+    }
     for row in range(1, len(grid)):
         part, kind, region, season, raw = (_cell(grid, row, i) for i in range(5))
         if not raw:
             continue
         conditions: dict[str, Any] = {"season": season}
+        notes = ""
         if part == "秧苗":
             stage, unit = f"秧苗-{kind}", "克/箱" if "箱" in kind else "克/坪"
         else:
             stage, unit = "本田全期推薦量", None
             conditions.update({"variety": kind, "region_group": region})
+            if (kind, region, season, raw) in corroborated:
+                unit = "kg/ha"
+                notes = f"現行網頁未標單位。較早官方手冊相符列標為公斤氮／公頃：{unit_evidence}"
+            else:
+                notes = "本田推薦量單位原表未在此表格列明"
         result.append(_record(table, row, 4, "N", "amount", stage, raw, unit, conditions,
-                              "本田推薦量單位原表未在此表格列明" if unit is None else ""))
+                              notes))
 
     # Table 2 and 3: soil-test-conditioned P2O5 / K2O amount by crop season.
     for ordinal, nutrient, method, analyte in (
@@ -141,13 +138,23 @@ def build_rice_recommendations(tables: list[dict[str, Any]]) -> list[dict[str, A
             kind = _cell(grid, row, kind_column)
             conditions = {"variety": kind, "region_or_soil": _cell(grid, row, 1)} \
                 if ordinal == 4 else {"region_or_soil": _cell(grid, row, 1)}
-            row_nutrient = kind if ordinal == 5 else "N"
-            if ordinal == 5:
-                conditions["region_or_soil"] = _cell(grid, row, 1)
+            row_nutrient = {"磷酐": "P2O5", "氧化鉀": "K2O"}[kind] if ordinal == 5 else "N"
+            if ordinal == 5 and conditions["region_or_soil"].startswith("一期("):
+                conditions["season"] = "一期作"
             for column, stage in stage_columns:
                 raw = _cell(grid, row, column)
-                result.extend(_distribution_records(table, row, column, row_nutrient,
-                                                    stage, raw, conditions))
+                record_conditions = conditions.copy()
+                note = ""
+                low, high = _number_range(raw)
+                if low is not None and high is not None and low != high:
+                    record_conditions["expert_judgment"] = "需按同一來源列共同判讀各期分配率"
+                    record_conditions["reported_rate_range"] = [min(low, high), max(low, high)]
+                    note = "原表有兩個端值，未指定各端值對應期作或如何搭配其他施肥時期"
+                    value = ""
+                else:
+                    value = raw
+                result.append(_record(table, row, column, row_nutrient, "distribution_rate",
+                                      stage, value, "%", record_conditions, note, source_raw=raw))
 
     # Table 6: two distinct management targets, with target yield as a condition.
     table, grid = rice[6], rice[6]["grid"]
@@ -183,6 +190,6 @@ def build_rice_recommendations(tables: list[dict[str, Any]]) -> list[dict[str, A
             for nutrient, raw in (("P2O5", parts[0]), ("K2O", parts[1])):
                 result.append(_record(table, row, column, nutrient, "amount", "全期推薦量",
                                       raw, "公斤/公頃", conditions,
-                                      f"原表成對數值 {pair}，順序為 P2O5-K2O"))
+                                      f"原表成對數值 {pair}，順序為 P2O5-K2O", source_raw=pair))
 
     return result

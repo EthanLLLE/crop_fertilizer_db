@@ -1,0 +1,4 @@
+﻿web_id,record_id,table_ordinal,row,column,original,reason
+1,rice-t1-r11-c4-n,1,11,4,120-130,缺單位，待核對
+1,rice-t1-r12-c4-n,1,12,4,90-120,缺單位，待核對
+10,crop-10-t1-r3-c4-p2o5,1,3,4,15-,現行農糧署網頁仍顯示 15-。另有官方蒜球生產手冊列 15%，但適用時點是定植後60天，本表為移植後50天，故保留原值待核。參考：https://www.afa.gov.tw/cht/index.php?act=download&ids=30838#page=22

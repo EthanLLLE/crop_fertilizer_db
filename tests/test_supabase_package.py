@@ -38,8 +38,8 @@ class SupabasePackageTests(unittest.TestCase):
         issues = json.loads((ROOT / "output/reports/source_differences.json").read_text(encoding="utf-8"))
         recommendations = json.loads((ROOT / "output/data/fertilizer_recommendations.json").read_text(encoding="utf-8"))
         self.assertEqual((len(entries), len(source), len(preferred), len(issues)), (127, 158, 159, 6))
-        self.assertEqual(len(recommendations), 164)
-        self.assertEqual({row["web_id"] for row in recommendations}, {1})
+        self.assertEqual(len(recommendations), 3242)
+        self.assertEqual(len({row["web_id"] for row in recommendations}), 123)
 
     def test_reader_configuration_has_no_write_grants(self):
         script = (ROOT / "src/configure_maiagent_reader.py").read_text(encoding="utf-8")

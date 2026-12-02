@@ -59,8 +59,8 @@ class OutputTests(unittest.TestCase):
         self.assertEqual(connection.execute("SELECT COUNT(*) FROM handbook_entries").fetchone()[0], 127)
         self.assertEqual(connection.execute("SELECT COUNT(*) FROM data_quality_issues").fetchone()[0], 6)
         self.assertEqual(connection.execute("SELECT COUNT(*) FROM preferred_tables").fetchone()[0], 159)
-        self.assertEqual(connection.execute("SELECT COUNT(*) FROM fertilizer_recommendations").fetchone()[0], 164)
-        self.assertEqual(connection.execute("SELECT COUNT(*) FROM v_fertilizer_recommendations").fetchone()[0], 164)
+        self.assertEqual(connection.execute("SELECT COUNT(*) FROM fertilizer_recommendations").fetchone()[0], 3242)
+        self.assertEqual(connection.execute("SELECT COUNT(*) FROM v_fertilizer_recommendations").fetchone()[0], 3242)
         connection.close()
 
     def test_rice_structured_recommendation_examples_keep_conditions_and_provenance(self):
@@ -68,7 +68,8 @@ class OutputTests(unittest.TestCase):
         main_field_n = next(r for r in rows if r["recommendation_id"] == "rice-t1-r5-c4-n")
         self.assertEqual((main_field_n["nutrient"], main_field_n["value_min"], main_field_n["value_max"]),
                          ("N", 110.0, 140.0))
-        self.assertIsNone(main_field_n["unit"])
+        self.assertEqual(main_field_n["unit"], "kg/ha")
+        self.assertIn("tydares.gov.tw", main_field_n["notes"])
         self.assertEqual(main_field_n["conditions"]["season"], "一期作")
         self.assertEqual(main_field_n["verification_status"], "pending_source_review")
 
@@ -78,16 +79,16 @@ class OutputTests(unittest.TestCase):
         self.assertEqual((soil_p["value_min"], soil_p["value_max"], soil_p["unit"]),
                          (70.0, 80.0, "公斤/公頃"))
 
-        unspecified = next(r for r in rows if r["recommendation_id"] == "rice-t4-r2-c3-n-s1")
+        unspecified = next(r for r in rows if r["recommendation_id"] == "rice-t4-r2-c3-n")
         self.assertEqual(unspecified["value_raw"], "--")
         self.assertEqual(unspecified["value_status"], "not_specified")
         self.assertIsNone(unspecified["value_min"])
 
-        paired_rate = next(r for r in rows if r["recommendation_id"] == "rice-t4-r2-c2-n-s1")
+        paired_rate = next(r for r in rows if r["recommendation_id"] == "rice-t4-r2-c2-n")
         self.assertEqual(paired_rate["value_raw"], "45-50")
-        self.assertEqual(paired_rate["value_component_raw"], "45")
-        self.assertEqual(paired_rate["conditions"]["season"], "一期作")
-        self.assertEqual(paired_rate["value_min"], paired_rate["value_max"])
+        self.assertIsNone(paired_rate["value_min"])
+        self.assertEqual(paired_rate["conditions"]["reported_rate_range"], [45, 50])
+        self.assertNotIn("season", paired_rate["conditions"])
 
         yield_row = next(r for r in rows if r["recommendation_id"] == "rice-t6-r1-c3-n")
         self.assertEqual(yield_row["conditions"]["target_yield"]["value_raw"], "6,700")

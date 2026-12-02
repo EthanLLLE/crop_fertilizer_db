@@ -25,6 +25,17 @@ from typing import Any, Iterable
 
 from lxml import etree
 from lxml import html as lxml_html
+from allocation_review import apply_documented_application_counts, audit_allocations
+from review_records import apply_reviews, prioritize_reviews
+from rag_documents import corpus_revision, iter_documents
+from structure_coverage import build_explicit_conditions, coverage_report
+from structure_batch_four import build_batch_four_cultivation, build_batch_four_fertilizer
+from structure_batch_three import build_batch_three_cultivation, build_batch_three_fertilizer
+from structure_batch_two import build_batch_two_cultivation, build_batch_two_fertilizer
+from structure_batch_one import build_batch_one_cultivation, build_batch_one_fertilizer
+from structure_edamame import build_edamame_cultivation, build_edamame_fertilizer
+from structure_sweet_potato import build_sweet_potato_cultivation, build_sweet_potato_fertilizer
+from structure_onion import build_onion_cultivation, build_onion_fertilizer
 from structure_recommendations import build_rice_recommendations
 
 
@@ -273,8 +284,10 @@ def build_database(
     source_tables: list[dict[str, Any]],
     preferred_tables: list[dict[str, Any]],
     recommendations: list[dict[str, Any]],
+    cultivation: list[dict[str, Any]],
     issues: list[dict[str, Any]],
     fetched_at: str,
+    rag_revision: str,
 ) -> None:
     if path.exists():
         path.unlink()
@@ -377,6 +390,35 @@ def build_database(
         FROM fertilizer_recommendations r
         JOIN handbook_entries e ON e.entry_id = r.entry_id
         JOIN preferred_tables t ON t.table_id = r.source_table_id;
+        CREATE TABLE cultivation_recommendations (
+            rule_id TEXT PRIMARY KEY,
+            web_id INTEGER NOT NULL REFERENCES handbook_entries(web_id),
+            rule_type TEXT NOT NULL,
+            source_field TEXT NOT NULL,
+            source_excerpt TEXT NOT NULL,
+            rule_json TEXT NOT NULL,
+            pdf_page INTEGER,
+            printed_page INTEGER,
+            verification_status TEXT NOT NULL
+        );
+        CREATE VIEW v_cultivation_recommendations AS
+        SELECT r.*, e.crop_name FROM cultivation_recommendations r
+        JOIN handbook_entries e USING (web_id);
+        CREATE VIEW v_fertilizer_amounts AS
+        SELECT recommendation_id AS record_id, web_id, crop_name, nutrient, stage,
+               value_min, value_max, unit, conditions_json, source_table_ordinal,
+               NULL AS source_field, NULL AS source_excerpt, verification_status
+        FROM v_fertilizer_recommendations WHERE recommendation_type = 'amount'
+        UNION ALL
+        SELECT r.rule_id || '-' || n.key, r.web_id, r.crop_name, n.key, '全期推薦量',
+               json_extract(n.value, '$[0]'), json_extract(n.value, '$[1]'),
+               json_extract(r.rule_json, '$.unit'),
+               json_remove(r.rule_json, '$.amounts', '$.concentrations', '$.unit'), NULL,
+               r.source_field, r.source_excerpt, r.verification_status
+        FROM v_cultivation_recommendations r
+        JOIN json_each(COALESCE(json_extract(r.rule_json, '$.amounts'),
+                               json_extract(r.rule_json, '$.concentrations'))) n
+        WHERE r.rule_type = 'fertilizer-text';
         CREATE VIRTUAL TABLE entry_search USING fts5(
             crop_name,
             cultivation_notes,
@@ -522,7 +564,23 @@ def build_database(
                 issue["pdf_page"],
             ),
         )
+    connection.executemany(
+        "INSERT INTO cultivation_recommendations VALUES (?,?,?,?,?,?,?,?,?)",
+        [(r["rule_id"], r["web_id"], r["rule_type"], r["source_field"], r["source_excerpt"],
+          json.dumps(r["rule"], ensure_ascii=False), r["pdf_page"], r["printed_page"],
+          r["verification_status"]) for r in cultivation],
+    )
     connection.execute("INSERT INTO entry_search(entry_search) VALUES ('rebuild')")
+    coverage, _ = coverage_report(entries, recommendations, cultivation)
+    connection.execute(
+        "CREATE TABLE structured_coverage (web_id INTEGER PRIMARY KEY, coverage_json TEXT NOT NULL)"
+    )
+    connection.executemany(
+        "INSERT INTO structured_coverage VALUES (?, ?)",
+        [(row["web_id"], json.dumps(row, ensure_ascii=False)) for row in coverage],
+    )
+    connection.execute("CREATE TABLE rag_metadata (corpus_revision TEXT NOT NULL)")
+    connection.execute("INSERT INTO rag_metadata VALUES (?)", (rag_revision,))
     connection.commit()
     connection.close()
 
@@ -533,6 +591,7 @@ def main() -> int:
     parser.add_argument("--corrections", type=Path, default=Path("config/manual_corrections.json"))
     parser.add_argument("--output", type=Path, default=Path("output"))
     parser.add_argument("--snapshot", type=Path, help="Use an existing IndexPost JSON snapshot")
+    parser.add_argument("--review-decisions", type=Path, help="JSON array of expert review decisions")
     args = parser.parse_args()
 
     manifest, manifest_entries = load_manifest(args.manifest)
@@ -607,7 +666,27 @@ def main() -> int:
                     dict(table, web_id=web_id, crop_name=crop_name, source="pdf_verified_overlay")
                 )
     preferred_tables.sort(key=lambda table: (table["web_id"], table["ordinal"]))
-    recommendations = build_rice_recommendations(preferred_tables)
+    recommendations = build_rice_recommendations(preferred_tables) + build_onion_fertilizer(preferred_tables)
+    recommendations.extend(build_sweet_potato_fertilizer(preferred_tables))
+    recommendations.extend(build_edamame_fertilizer(preferred_tables))
+    cultivation = build_onion_cultivation(processed_entries)
+    cultivation.extend(build_sweet_potato_cultivation(processed_entries))
+    cultivation.extend(build_edamame_cultivation(processed_entries))
+    recommendations.extend(build_batch_one_fertilizer(preferred_tables, processed_entries))
+    cultivation.extend(build_batch_one_cultivation(processed_entries))
+    recommendations.extend(build_batch_two_fertilizer(preferred_tables))
+    cultivation.extend(build_batch_two_cultivation(processed_entries))
+    recommendations.extend(build_batch_three_fertilizer(processed_entries, preferred_tables))
+    cultivation.extend(build_batch_three_cultivation(processed_entries))
+    recommendations.extend(build_batch_four_fertilizer(processed_entries, preferred_tables))
+    cultivation.extend(build_batch_four_cultivation(processed_entries, preferred_tables))
+    cultivation.extend(build_explicit_conditions(processed_entries))
+    apply_documented_application_counts(processed_entries, recommendations)
+    allocation_findings = audit_allocations(recommendations)
+    decisions = (json.loads(args.review_decisions.read_text(encoding="utf-8"))
+                 if args.review_decisions else [])
+    review_queue = apply_reviews(processed_entries, preferred_tables, recommendations, cultivation, decisions)
+    coverage, gaps = coverage_report(processed_entries, recommendations, cultivation)
     issues = [
         {
             "web_id": web_id,
@@ -717,6 +796,39 @@ def main() -> int:
         output / "reports" / "source_differences.csv", issues,
         ["web_id", "crop_name", "severity", "reason", "resolution", "printed_page", "pdf_page"],
     )
+    (output / "data" / "cultivation_recommendations.json").write_text(
+        json.dumps(cultivation, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    write_csv(
+        output / "data" / "cultivation_recommendations.csv",
+        [{**row, "rule": json.dumps(row["rule"], ensure_ascii=False)} for row in cultivation],
+        list(cultivation[0]),
+    )
+    (output / "reports" / "allocation_review.json").write_text(
+        json.dumps(allocation_findings, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    for name, rows in (("structured_coverage", coverage), ("fertilizer_gaps", gaps)):
+        (output / "reports" / f"{name}.json").write_text(
+            json.dumps(rows, ensure_ascii=False, indent=2), encoding="utf-8"
+        )
+        write_csv(output / "reports" / f"{name}.csv", rows, list(rows[0]))
+
+    with (output / "reports" / "expert_review_queue.jsonl").open("w", encoding="utf-8") as handle:
+        for item in review_queue:
+            handle.write(json.dumps(item, ensure_ascii=False) + "\n")
+
+    priorities = prioritize_reviews(review_queue, gaps, allocation_findings)
+    with (output / "reports" / "expert_review_priority.jsonl").open("w", encoding="utf-8") as handle:
+        for item in priorities:
+            handle.write(json.dumps(item, ensure_ascii=False) + "\n")
+
+    documents = list(iter_documents(processed_entries, preferred_tables))
+    rag_revision = corpus_revision(documents)
+    with (output / "data" / "rag_documents.jsonl").open("w", encoding="utf-8") as handle:
+        for document in documents:
+            handle.write(json.dumps({**document, "corpus_revision": rag_revision},
+                                    ensure_ascii=False) + "\n")
+
     build_database(
         output / "db" / "fertilizer_handbook.sqlite",
         manifest["publication"],
@@ -724,8 +836,10 @@ def main() -> int:
         all_tables,
         preferred_tables,
         recommendations,
+        cultivation,
         issues,
         fetched_at,
+        rag_revision,
     )
 
     category_counts: dict[str, int] = {}
@@ -736,6 +850,7 @@ def main() -> int:
         if not all(entry[key] for key in ("cultivation_notes", "soil_adaptation", "fertilization_notes"))
     ]
     report = {
+        "rag_corpus_revision": rag_revision,
         "status": "passed" if not preferred_section_failures else "needs_review",
         "fetched_at": fetched_at,
         "source_mode": source_mode,
@@ -747,7 +862,8 @@ def main() -> int:
         "table_count": len(all_tables),
         "preferred_table_count": len(preferred_tables),
         "structured_recommendation_count": len(recommendations),
-        "structured_recommendation_pilot": "水稻（web_id=1），第1至7表",
+        "cultivation_recommendation_count": len(cultivation),
+        "structured_recommendation_pilot": "水稻、洋蔥、甘藷、毛豆及第一至四批",
         "pdf_verified_entry_count": len(corrections),
         "source_entries_without_all_three_sections": [
             {

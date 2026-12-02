@@ -1,0 +1,1018 @@
+[
+  {
+    "web_id": 1,
+    "crop_name": "水稻",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 61,
+    "crop_name": "玉米",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 63,
+    "crop_name": "高粱",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 64,
+    "crop_name": "粟(小米)",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 155,
+    "crop_name": "燕麥",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 140,
+    "crop_name": "蕎麥",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 67,
+    "crop_name": "薏苡(薏仁)",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 154,
+    "crop_name": "小麥",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 3,
+    "crop_name": "甘藷",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 110,
+    "crop_name": "馬鈴薯",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 153,
+    "crop_name": "木薯(樹薯)",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 143,
+    "crop_name": "落花生",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 60,
+    "crop_name": "大豆(黃豆、青皮豆、毛豆、黑豆)",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 65,
+    "crop_name": "綠豆",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 66,
+    "crop_name": "紅豆",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 62,
+    "crop_name": "胡麻(芝麻)",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 42,
+    "crop_name": "油用向日葵",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 5,
+    "crop_name": "茶樹",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 6,
+    "crop_name": "甘蔗",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 72,
+    "crop_name": "桑樹",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 74,
+    "crop_name": "藺草",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 73,
+    "crop_name": "薄荷",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 71,
+    "crop_name": "食用美人蕉",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 41,
+    "crop_name": "洛神花",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 69,
+    "crop_name": "仙草",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 144,
+    "crop_name": "山藥",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 68,
+    "crop_name": "山葵",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 152,
+    "crop_name": "葉用枸杞",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 151,
+    "crop_name": "桂花",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 150,
+    "crop_name": "咖啡",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 149,
+    "crop_name": "杭菊",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 23,
+    "crop_name": "柑橘類",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 22,
+    "crop_name": "香蕉",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 27,
+    "crop_name": "鳳梨",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 29,
+    "crop_name": "木瓜",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 24,
+    "crop_name": "荔枝",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 25,
+    "crop_name": "番石榴",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 26,
+    "crop_name": "蓮霧",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 28,
+    "crop_name": "芒果(檬果)",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 30,
+    "crop_name": "楊桃",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 83,
+    "crop_name": "李",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 75,
+    "crop_name": "梅",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 82,
+    "crop_name": "桃",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 32,
+    "crop_name": "梨",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 78,
+    "crop_name": "蘋果",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 33,
+    "crop_name": "印度棗",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 34,
+    "crop_name": "甜柿",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 77,
+    "crop_name": "番荔枝(釋迦)",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 36,
+    "crop_name": "枇杷",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 80,
+    "crop_name": "可可椰子",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 35,
+    "crop_name": "葡萄",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 81,
+    "crop_name": "百香果",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 147,
+    "crop_name": "紅龍果(火龍果)",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 146,
+    "crop_name": "酪梨",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 145,
+    "crop_name": "紅棗",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 8,
+    "crop_name": "蘿蔔",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 130,
+    "crop_name": "胡蘿蔔",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 138,
+    "crop_name": "豆薯",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 135,
+    "crop_name": "牛蒡",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 12,
+    "crop_name": "麻竹",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 124,
+    "crop_name": "綠竹",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 129,
+    "crop_name": "薑",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 9,
+    "crop_name": "芋(水芋、旱芋)",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 114,
+    "crop_name": "荸薺",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 126,
+    "crop_name": "嫩莖萵苣(菜心)",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 122,
+    "crop_name": "蓮子(蓮藕)",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 108,
+    "crop_name": "茭白筍",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 13,
+    "crop_name": "蘆筍",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 112,
+    "crop_name": "球莖甘藍(結頭菜)",
+    "fertilizer": "已欄位化",
+    "cultivation": "來源未記載",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 125,
+    "crop_name": "榨菜",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 134,
+    "crop_name": "芥菜",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 14,
+    "crop_name": "甘藍(高麗菜)",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 121,
+    "crop_name": "結球白菜(包心大白菜)",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 115,
+    "crop_name": "萵苣",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 118,
+    "crop_name": "菠菜",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 127,
+    "crop_name": "蕹菜(空心菜)",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 109,
+    "crop_name": "茼蒿",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 123,
+    "crop_name": "葉用甘藷",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 136,
+    "crop_name": "芹菜",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 132,
+    "crop_name": "洋蔥",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 10,
+    "crop_name": "大蒜",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 11,
+    "crop_name": "蔥",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 105,
+    "crop_name": "韭菜(青韭、韭黃、韭菜花)",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 139,
+    "crop_name": "山蘇(台灣山蘇花)",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 116,
+    "crop_name": "紫蘇",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 15,
+    "crop_name": "花椰菜",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 101,
+    "crop_name": "青花菜",
+    "fertilizer": "已欄位化",
+    "cultivation": "來源未記載",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 133,
+    "crop_name": "金針花",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 137,
+    "crop_name": "毛豆",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 21,
+    "crop_name": "菜豆",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 106,
+    "crop_name": "豇豆",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 131,
+    "crop_name": "蠶豆",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 128,
+    "crop_name": "豌豆",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 104,
+    "crop_name": "苦瓜",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 111,
+    "crop_name": "甜瓜",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 117,
+    "crop_name": "絲瓜",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 99,
+    "crop_name": "胡瓜(黃瓜)",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 119,
+    "crop_name": "越瓜",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 100,
+    "crop_name": "扁蒲",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 18,
+    "crop_name": "西瓜",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 17,
+    "crop_name": "洋香瓜",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 103,
+    "crop_name": "茄子",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 19,
+    "crop_name": "番茄",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 113,
+    "crop_name": "甜椒",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 20,
+    "crop_name": "草莓",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 120,
+    "crop_name": "菱角",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 98,
+    "crop_name": "火鶴",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 37,
+    "crop_name": "百合",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 38,
+    "crop_name": "玫瑰",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 39,
+    "crop_name": "菊花",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 97,
+    "crop_name": "盆菊",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 40,
+    "crop_name": "唐菖蒲",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 94,
+    "crop_name": "銀柳",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 93,
+    "crop_name": "薑花",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 92,
+    "crop_name": "聖誕紅",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 91,
+    "crop_name": "報歲蘭",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 95,
+    "crop_name": "石斛蘭",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 96,
+    "crop_name": "蝴蝶蘭",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 89,
+    "crop_name": "豆科綠肥",
+    "fertilizer": "不適用：改查綠肥管理",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 85,
+    "crop_name": "油菜綠肥",
+    "fertilizer": "不適用：改查綠肥管理",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 86,
+    "crop_name": "青割玉米",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 156,
+    "crop_name": "甜高粱",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 84,
+    "crop_name": "蘇丹草",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 87,
+    "crop_name": "盤固草",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 88,
+    "crop_name": "狼尾草",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 90,
+    "crop_name": "尼羅草",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  },
+  {
+    "web_id": 148,
+    "crop_name": "燕麥草",
+    "fertilizer": "已欄位化",
+    "cultivation": "已欄位化",
+    "soil": "已欄位化",
+    "verification_status": "pending_source_review"
+  }
+]

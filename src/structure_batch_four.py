@@ -65,6 +65,13 @@ def build_batch_four_fertilizer(entries, tables):
                 if web_id == 78 and rate and value == "5 (依樹勢決定)":
                     value = "5"
                     conditions["expert_judgment"] = "施用須依樹勢決定"
+                if (web_id, ordinal, row, col, raw) in {
+                    (26, 1, 2, 5, "50-40"), (26, 1, 2, 7, "10-20"),
+                }:
+                    ends = _number_range(value)
+                    conditions["reported_rate_range"] = sorted(ends)
+                    conditions["expert_judgment"] = "催花後與採收後的氮肥端值需按原表同列共同判讀"
+                    value = ""
                 if " 或 " in raw:
                     conditions["alternative_unit"] = True
                 ceiling = re.fullmatch(r"<\s*(\d+(?:\.\d+)?)", value)
@@ -77,6 +84,8 @@ def build_batch_four_fertilizer(entries, tables):
                 notes = "原格含限定、複合或不完整數值，待核對" if unresolved else ""
                 if "amount_upper_bound" in conditions:
                     notes = "來源只列嚴格上限，未提供下限或單一建議量"
+                if "reported_rate_range" in conditions:
+                    notes = "保留原格端值，未推定獨立可用的百分比"
                 if "split_schedule" in conditions:
                     notes = "原格只明列等分次數與時程，未列逐次百分比"
                 if corroboration:

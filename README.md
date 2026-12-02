@@ -1,6 +1,6 @@
 # 作物施肥手冊資料庫（來源校正版）
 
-目前版本：`0.5.0`
+目前版本：`0.6.0`
 
 本專案擷取農業部「田邊好幫手」之113年農糧署《作物施肥手冊》網頁資料，
 依手冊目錄選出12類、127個條目，並以純文字版補漏、PDF裁決差異，輸出CSV、JSON與SQLite。
@@ -272,3 +272,54 @@ LLM 工具的輸入定義見 `docs/expert_request.schema.json`。
 外部工具可啟動 `python3 src/serve_expert.py`，再向本機
 `http://127.0.0.1:8765/v1/retrieve` POST JSON。輸入格式與標準輸入介面相同。
 服務只監聽本機位址，並以唯讀方式連 SQLite。
+
+本機 Ollama 有安裝嵌入模型時，可額外用向量重排全文候選：
+
+```bash
+python3 src/search_rag_index.py '洋蔥氧化鉀推薦量' --web-id 132 --embedding-model nomic-embed-text |
+  python3 src/retrieve_evidence.py --request-json
+```
+
+這是全文候選的向量重排，不涵蓋全文未命中的文件。預設仍可離線只用全文索引。
+
+加上 `--independent-semantic` 可在指定或已辨識的作物範圍內獨立搜尋向量，
+並與全文結果融合。此模式即使全文零命中也可回傳候選，每次查詢會重算範圍內的向量。
+
+```bash
+python3 src/search_rag_index.py 'bulb nutrient management' --web-id 132 \
+  --embedding-model nomic-embed-text --independent-semantic |
+  python3 src/retrieve_evidence.py --request-json
+```
+
+若需重複查詢，可加 `--embedding-cache /path/to/vectors.sqlite` 重用文件向量。
+快取依語料版本與已安裝模型的指紋分開保存。第二次查詢仍會計算查詢本身的向量。
+
+未指定作物且查詢未提及作物名稱時，`--independent-semantic` 搭配
+`--embedding-cache` 會搜尋全手冊。首次查詢會建立文件向量，後續可重用。
+此模式產生的作物是索引候選，專家工具會要求確認作物。
+
+```bash
+python3 src/search_rag_index.py '栽培介質電導度與扦插' \
+  --embedding-model nomic-embed-text --independent-semantic \
+  --embedding-cache /tmp/crop-vectors.sqlite |
+  python3 src/retrieve_evidence.py --request-json
+```
+
+可以用本機 LLM 選擇證據並回傳來源紀錄：
+
+```bash
+python3 src/ask_expert.py '蝴蝶蘭液肥的氮濃度' --web-id 96 --nutrient N
+```
+
+模型只選擇候選 ID，數值、來源和覆核結果直接取自資料。
+作物未確認時，先回傳候選作物。向量搜尋可搭配
+`--embedding-model nomic-embed-text` 與 `--embedding-cache /tmp/crop-vectors.sqlite`。
+
+同時查詢施用量與分配率時，模型會分別選取來源紀錄。未取得引用的類別列在
+`missing_requested_categories`，需補充的適用條件列在 `candidate_follow_up`。
+
+逐一檢查所有作物的全文索引查詢與 SQLite 來源 ID 解析：
+
+```bash
+python3 src/evaluate_retrieval.py --all-crops
+```

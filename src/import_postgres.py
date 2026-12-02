@@ -22,6 +22,9 @@ def read_json(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+from structure_recommendations import validate_recommendation_values
+
+
 def validate_local_inputs(entries, source_tables, preferred_tables, issues, recommendations, cultivation) -> None:
     if len(entries) != 127:
         raise RuntimeError(f"Expected 127 entries, found {len(entries)}")
@@ -35,6 +38,7 @@ def validate_local_inputs(entries, source_tables, preferred_tables, issues, reco
         raise RuntimeError("At least one preferred entry has an incomplete core section")
     if len(source_tables) != 158 or len(preferred_tables) != 159 or len(issues) != 6:
         raise RuntimeError("Generated source counts do not match the validated package")
+    validate_recommendation_values(recommendations)
     entry_by_id = {entry["web_id"]: entry for entry in entries}
     table_by_key = {(table["web_id"], table["ordinal"]): table for table in preferred_tables}
     for row in recommendations:

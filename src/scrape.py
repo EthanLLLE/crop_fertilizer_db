@@ -36,7 +36,7 @@ from structure_batch_one import build_batch_one_cultivation, build_batch_one_fer
 from structure_edamame import build_edamame_cultivation, build_edamame_fertilizer
 from structure_sweet_potato import build_sweet_potato_cultivation, build_sweet_potato_fertilizer
 from structure_onion import build_onion_cultivation, build_onion_fertilizer
-from structure_recommendations import build_rice_recommendations
+from structure_recommendations import build_rice_recommendations, validate_recommendation_values
 
 
 BASE_URL = "https://m.moa.gov.tw"
@@ -681,6 +681,7 @@ def main() -> int:
     recommendations.extend(build_batch_four_fertilizer(processed_entries, preferred_tables))
     cultivation.extend(build_batch_four_cultivation(processed_entries, preferred_tables))
     cultivation.extend(build_explicit_conditions(processed_entries))
+    validate_recommendation_values(recommendations)
     apply_documented_application_counts(processed_entries, recommendations)
     allocation_findings = audit_allocations(recommendations)
     decisions = (json.loads(args.review_decisions.read_text(encoding="utf-8"))

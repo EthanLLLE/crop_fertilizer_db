@@ -50584,18 +50584,23 @@
     "recommendation_type": "distribution_rate",
     "nutrient": "N",
     "stage": "催花後",
-    "value_min": 50.0,
-    "value_max": 40.0,
+    "value_min": null,
+    "value_max": null,
     "value_raw": "50-40",
-    "value_component_raw": "50-40",
+    "value_component_raw": "",
     "unit": "%",
     "conditions": {
-      "table_scope": "表、蓮霧的施肥推薦量及分配率"
+      "table_scope": "表、蓮霧的施肥推薦量及分配率",
+      "reported_rate_range": [
+        40.0,
+        50.0
+      ],
+      "expert_judgment": "催花後與採收後的氮肥端值需按原表同列共同判讀"
     },
-    "notes": "",
+    "notes": "保留原格端值，未推定獨立可用的百分比",
     "source": "official_web",
     "verification_status": "pending_source_review",
-    "value_status": "specified"
+    "value_status": "not_specified"
   },
   {
     "recommendation_id": "crop-26-t1-r2-c6-n",
@@ -50632,18 +50637,23 @@
     "recommendation_type": "distribution_rate",
     "nutrient": "N",
     "stage": "採收後",
-    "value_min": 10.0,
-    "value_max": 20.0,
+    "value_min": null,
+    "value_max": null,
     "value_raw": "10-20",
-    "value_component_raw": "10-20",
+    "value_component_raw": "",
     "unit": "%",
     "conditions": {
-      "table_scope": "表、蓮霧的施肥推薦量及分配率"
+      "table_scope": "表、蓮霧的施肥推薦量及分配率",
+      "reported_rate_range": [
+        10.0,
+        20.0
+      ],
+      "expert_judgment": "催花後與採收後的氮肥端值需按原表同列共同判讀"
     },
-    "notes": "",
+    "notes": "保留原格端值，未推定獨立可用的百分比",
     "source": "official_web",
     "verification_status": "pending_source_review",
-    "value_status": "specified"
+    "value_status": "not_specified"
   },
   {
     "recommendation_id": "crop-26-t1-r3-c1-p2o5",

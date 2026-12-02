@@ -193,3 +193,20 @@ def build_rice_recommendations(tables: list[dict[str, Any]]) -> list[dict[str, A
                                       f"原表成對數值 {pair}，順序為 P2O5-K2O", source_raw=pair))
 
     return result
+
+
+def validate_recommendation_values(recommendations):
+    """Reject invalid numeric bounds before publishing generated outputs."""
+    from math import isfinite
+
+    for row in recommendations:
+        key = row["recommendation_id"]
+        low, high = row["value_min"], row["value_max"]
+        if low is None and high is None and row["value_status"] == "not_specified":
+            continue
+        if (row["value_status"] != "specified"
+                or type(low) not in (int, float) or type(high) not in (int, float)
+                or not isfinite(low) or not isfinite(high) or not 0 <= low <= high):
+            raise ValueError(f"Invalid fertilizer bounds: {key}")
+        if row["recommendation_type"] == "distribution_rate" and (row["unit"] != "%" or high > 100):
+            raise ValueError(f"Invalid fertilizer allocation percentage: {key}")
